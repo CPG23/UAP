@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T18:57:36Z",
+  "timestamp": "2026-11-30T12:31:28Z",
   "articles": [
     {
       "id": "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
@@ -9,7 +9,7 @@
       "date": "2026-11-28",
       "publishedAt": "2026-10-23T07:00:00Z",
       "summary": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future.",
-      "mentions": 20,
+      "mentions": 23,
       "otherSources": [
         {
           "title": "Pentagon releases declassified UFO files from various federal agencies - ABC News",
@@ -42,24 +42,6 @@
           "url": "https://www.war.gov/News/Releases/Release/Article/4499305/department-of-war-publishes-second-release-of-unidentified-anomalous-phenomena/",
           "publishedAt": "2026-05-22T00:00:00Z",
           "displayedAt": "2026-05-22T00:00:00Z"
-        },
-        {
-          "title": "Flying saucers over nuclear bases, supersonic flights & “biological samples”: What declassified US files reveal about UFOs",
-          "source": "ProtoThema English",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQjBucUZweEV6TWVUSkpnMkM2RWY4MlR6b0M0U0JHR1hGVkNVbjNBYWp6cWZGbDd1RGIyd2hKUG4ycUpSRnJZNjFBUXBNSkRNTEhRTW5CRkJsTzFkV1RqalNiQ25ESTFxaGFTMXJRemZlbjVrMjRHblRvajJtWFF3RER0cmVZazNPNDYzTkdQS252UXZRS1doNUlGbU00NzRZZEFubU1zZllsRGxqLWtnSmY2eFEzaG04TzdNTHh0dldJakVyNm00a1VNSzB6eHV3Q3VUWUJ5bHllWTNTbVEzaGlNelZRUkdX?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQjBucUZweEV6TWVUSkpnMkM2RWY4MlR6b0M0U0JHR1hGVkNVbjNBYWp6cWZGbDd1RGIyd2hKUG4ycUpSRnJZNjFBUXBNSkRNTEhRTW5CRkJsTzFkV1RqalNiQ25ESTFxaGFTMXJRemZlbjVrMjRHblRvajJtWFF3RER0cmVZazNPNDYzTkdQS252UXZRS1doNUlGbU00NzRZZEFubU1zZllsRGxqLWtnSmY2eFEzaG04TzdNTHh0dldJakVyNm00a1VNSzB6eHV3Q3VUWUJ5bHllWTNTbVEzaGlNelZRUkdX?oc=5",
-          "publishedAt": "2026-11-28T18:04:00Z",
-          "displayedAt": "2026-11-29T18:57:36Z",
-          "isNew": true
-        },
-        {
-          "title": "Pentagon releases eighth batch of UFO files with new videos: What to know",
-          "source": "The News International",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDR0bGExOHhtclBwOExmckd2SXhGbnRlZWFXdDNLM0hfQTdiRGY2Sm53N09DSlZYcDlkODZWcHZXX3paZm5XeWRoUjdqVWVJQ1lYaS1BMlZhMDBxTVE2dDFHSTBEczhfcjVFb2JDeXpJbFdnbnhwWjk2STdsMmJxZEpidkNlYU81aDFJcmpSR0NXaHBqRkNTdVM0Skt0VlVtYXc3azEyQ3ppOHZhNVV4amxFSETSAbABQVVfeXFMT1dBUlZvOEZtMVpDV1ZQTVI4VXJiX3BEXzV1cG0ySlZDZjJ0VXhUR1I3WFpEdGxmd1hPQnh5NDZMcmc4akM1TkNOV1g2OUVVMEJzN25NMEl6dHZCbTJhcWZTVXpSR2ZuQnRrSTJETGcwYi1JeXpkRG1ubkxOUTVYUEZ4SXYzVFlNVmlRdGkzcGVMdjVHcUwyek1KcnBtT1JDbE9wTVVNY0dDQ0ZyZU9QSFk?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDR0bGExOHhtclBwOExmckd2SXhGbnRlZWFXdDNLM0hfQTdiRGY2Sm53N09DSlZYcDlkODZWcHZXX3paZm5XeWRoUjdqVWVJQ1lYaS1BMlZhMDBxTVE2dDFHSTBEczhfcjVFb2JDeXpJbFdnbnhwWjk2STdsMmJxZEpidkNlYU81aDFJcmpSR0NXaHBqRkNTdVM0Skt0VlVtYXc3azEyQ3ppOHZhNVV4amxFSETSAbABQVVfeXFMT1dBUlZvOEZtMVpDV1ZQTVI4VXJiX3BEXzV1cG0ySlZDZjJ0VXhUR1I3WFpEdGxmd1hPQnh5NDZMcmc4akM1TkNOV1g2OUVVMEJzN25NMEl6dHZCbTJhcWZTVXpSR2ZuQnRrSTJETGcwYi1JeXpkRG1ubkxOUTVYUEZ4SXYzVFlNVmlRdGkzcGVMdjVHcUwyek1KcnBtT1JDbE9wTVVNY0dDQ0ZyZU9QSFk?oc=5",
-          "publishedAt": "2026-11-28T14:52:00Z",
-          "displayedAt": "2026-11-29T11:08:58Z",
-          "isNew": true
         },
         {
           "title": "Pentagon releases eighth batch of declassified UFO files including a 1952 CIA flying saucer evaluation report",
@@ -110,20 +92,54 @@
           "displayedAt": "2026-09-18T07:00:00Z"
         },
         {
-          "title": "Pentagon releases new batch of UFO files",
-          "source": "WFAA",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmphY0VOZFVTRVdocWFaOVBDVE83QTRISkJlN3c0cV9qZ1ctWmJqS05GVGZiajFXVGplN1JNdS1HblRrUnVBQUFLODlGWnRWYTRmMXQ5MkI1YTVXT1BYaTdDLXhpVldiQVAtR0puR210WXRpSnQ1MzJLN1FjZWlXQnNTS01RYllNT3RKSWcwR1FRLTE1R25yUHdmSHhHTUZldnduZTdDZ0FLR0JrcjluV25xMHpzdm1FQmNtelBRNA?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmphY0VOZFVTRVdocWFaOVBDVE83QTRISkJlN3c0cV9qZ1ctWmJqS05GVGZiajFXVGplN1JNdS1HblRrUnVBQUFLODlGWnRWYTRmMXQ5MkI1YTVXT1BYaTdDLXhpVldiQVAtR0puR210WXRpSnQ1MzJLN1FjZWlXQnNTS01RYllNT3RKSWcwR1FRLTE1R25yUHdmSHhHTUZldnduZTdDZ0FLR0JrcjluV25xMHpzdm1FQmNtelBRNA?oc=5",
-          "publishedAt": "2026-09-18T07:00:00Z",
-          "displayedAt": "2026-09-18T07:00:00Z"
-        },
-        {
           "title": "Pentagon releases NEW batch of UFO files",
           "source": "Fox News",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aS1pnN09Ha2lNSDZqeVVWSDhLRGpkcHdKOGlOWm9XVTd6YU1QNnM4Q0NNVXRkbmdWR0Zfbm1iNDZqZm0yZzNXXzlkY09ObDh0TS0tMFFn?oc=5",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aS1pnN09Ha2lNSDZqeVVWSDhLRGpkcHdKOGlOWm9XVTd6YU1QNnM4Q0NNVXRkbmdWR0Zfbm1iNDZqZm0yZzNXXzlkY09ObDh0TS0tMFFn?oc=5",
           "publishedAt": "2026-08-08T07:00:00Z",
           "displayedAt": "2026-08-08T07:00:00Z"
+        },
+        {
+          "title": "UFO Disclosure 2026: Department Of War Releases Third Batch Of Files; Here's How To Access",
+          "source": "Mashable India",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWdHRWVYcUxTV01JVkd5eFV0aDVSNG9WWDh3a3p3WEZ5aEZjVDB6MEU0TEtnbjRaaUkyS1JGbzQwV2xOWHc3V3ZvUUhnNW5Va2k3VkZBaDFOQnFFa0x0cmsxY0J6bDdoT2VHRWdhQWdWVERwU0E4S0dNTVBzVzU0akNJVFpYcG5LeWdfdFgyMDB6WDhORXIyUVNiWjExaXlnU1gyYTNINm9ULXBxU05pZVhOSlYzaEVQUWxsVDRlT3ZjLVZX?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWdHRWVYcUxTV01JVkd5eFV0aDVSNG9WWDh3a3p3WEZ5aEZjVDB6MEU0TEtnbjRaaUkyS1JGbzQwV2xOWHc3V3ZvUUhnNW5Va2k3VkZBaDFOQnFFa0x0cmsxY0J6bDdoT2VHRWdhQWdWVERwU0E4S0dNTVBzVzU0akNJVFpYcG5LeWdfdFgyMDB6WDhORXIyUVNiWjExaXlnU1gyYTNINm9ULXBxU05pZVhOSlYzaEVQUWxsVDRlT3ZjLVZX?oc=5",
+          "publishedAt": "2026-06-12T07:00:00Z",
+          "displayedAt": "2026-11-30T12:31:28Z",
+          "isNew": true
+        },
+        {
+          "title": "United States: Department of War Publishes Second Release Of Unidentified Anomalous Phenomena Files",
+          "source": "The St Kitts Nevis Observer",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOWZ4Slc1dE1MaXdCaVRqd1BjVUhmbDB1X0ZmMVQzNjVWS3BlY3I0UVIzRHlnSGVlQUJuYTJKWVB5RGRFbzBIdHRZWkhrY0s3SWxNcUswUmZtbG1GaWsxb3o3THRIbDc5ekJ1Ni1wbXdUNnVuQzJJdnAwTjM4VDB1QS1hMDVSWjZBUGVJc0RIbFZxRHFoNGdheWN1NmFoQmN5M19HSUM4TTl1SDhwNnpJOHdQalBhR1VLeWdkMjhaTUlKTEhnM1lfVjM5ZmtYQ0lpV0lfOExR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOWZ4Slc1dE1MaXdCaVRqd1BjVUhmbDB1X0ZmMVQzNjVWS3BlY3I0UVIzRHlnSGVlQUJuYTJKWVB5RGRFbzBIdHRZWkhrY0s3SWxNcUswUmZtbG1GaWsxb3o3THRIbDc5ekJ1Ni1wbXdUNnVuQzJJdnAwTjM4VDB1QS1hMDVSWjZBUGVJc0RIbFZxRHFoNGdheWN1NmFoQmN5M19HSUM4TTl1SDhwNnpJOHdQalBhR1VLeWdkMjhaTUlKTEhnM1lfVjM5ZmtYQ0lpV0lfOExR?oc=5",
+          "publishedAt": "2026-05-26T07:00:00Z",
+          "displayedAt": "2026-05-26T07:00:00Z"
+        },
+        {
+          "title": "\"Meh\" Again: The Pentagon Drops Second Batch Of UAP Files [Video]",
+          "source": "2oceansvibe News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFA4NG5EcWNqVEJVbFI0b2dGNjc0VVlmb1VJWVlSZWZXeG1ON0ZCRnB1WGpXRmMtX3R3RkZ4LU5mdk40NXF2ZGhlMGpBWFY4bmFySDV5Nkh5RWlOLWRvUTI4VGpKNUxnSnN2ZEhDTGc5TmcxTnFsRThxbXdzQkhld1dWUEZoOThSMTRIaDJPWW5scTJpMXY2NlU2V2dZTGdFekE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFA4NG5EcWNqVEJVbFI0b2dGNjc0VVlmb1VJWVlSZWZXeG1ON0ZCRnB1WGpXRmMtX3R3RkZ4LU5mdk40NXF2ZGhlMGpBWFY4bmFySDV5Nkh5RWlOLWRvUTI4VGpKNUxnSnN2ZEhDTGc5TmcxTnFsRThxbXdzQkhld1dWUEZoOThSMTRIaDJPWW5scTJpMXY2NlU2V2dZTGdFekE?oc=5",
+          "publishedAt": "2026-05-25T07:00:00Z",
+          "displayedAt": "2026-05-25T07:00:00Z"
+        },
+        {
+          "title": "Pentagon releases new batch of declassified UFO files",
+          "source": "AnewZ",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3VVaWhlclg4N1RHcUtVV3VYZXp1OW9lWFpEaUlmNk1vWm9hbVpfN1BnM0o2MUNiYmpXMUgtaGdjTmUwajBpUUxJazJqQUlyd3pEQnN1M19oNDhKMDFmZmRuQ3NmNWkxU0FTRW53OU1JcERLbWRFNERZbEl3Njl6cUFVaEJMSFJCeTZvUmVoSmpjRW5kejh0OG5oaDZJWmsx?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3VVaWhlclg4N1RHcUtVV3VYZXp1OW9lWFpEaUlmNk1vWm9hbVpfN1BnM0o2MUNiYmpXMUgtaGdjTmUwajBpUUxJazJqQUlyd3pEQnN1M19oNDhKMDFmZmRuQ3NmNWkxU0FTRW53OU1JcERLbWRFNERZbEl3Njl6cUFVaEJMSFJCeTZvUmVoSmpjRW5kejh0OG5oaDZJWmsx?oc=5",
+          "publishedAt": "2026-05-23T07:00:00Z",
+          "displayedAt": "2026-05-23T07:00:00Z"
+        },
+        {
+          "title": "Pentagon releases 50 new UFO videos with 'orbs swarming in all directions'",
+          "source": "LADbible",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcm9FNHFGOUtxWFRKSFVFYTN1dFBFaHRXT0VDVldlUS1zdnlKU3ZXY082TFg2Y01NSU9TVFBfdExVeXhlR0dRR19oOVNuWWEwT1hOU2k4RVBTMl9BQ1VMaUsxX2dDd09NSEFCVjB3SjRIOFg3WVpndy1mQkx5c3JSS0wzZGluOWV5MlBMSDJCckw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcm9FNHFGOUtxWFRKSFVFYTN1dFBFaHRXT0VDVldlUS1zdnlKU3ZXY082TFg2Y01NSU9TVFBfdExVeXhlR0dRR19oOVNuWWEwT1hOU2k4RVBTMl9BQ1VMaUsxX2dDd09NSEFCVjB3SjRIOFg3WVpndy1mQkx5c3JSS0wzZGluOWV5MlBMSDJCckw?oc=5",
+          "publishedAt": "2026-05-23T07:00:00Z",
+          "displayedAt": "2026-11-30T12:31:28Z",
+          "isNew": true
         },
         {
           "title": "Pentagon releases new batch of declassified UFO files",
@@ -158,6 +174,14 @@
           "displayedAt": "2026-05-22T07:00:00Z"
         },
         {
+          "title": "UFO Disclosure 2026: Department Of War Releases Second Batch Of 222 UAP & ET Files; Here's How To Access",
+          "source": "Mashable India",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHRHbVhyS25pS2tLeDRTS196TDhHQy1XUjJnUEtPRjhMRUM1bW9yeUh4U2hxVnk3amVFNXVyblJHWG9weUpJMFFTTTBralJtRU5xWkdCZDY1dTI2VDRqRXNhdlZvUGlDazk3UV9RN2ZEcGhOMG1TajUwUXJad1AtZUJNQnRnRkZlbnpJRnI1SzZwZHFEbHVlWnRwZ2NZRjk5RV9RRFVuank4RnlMMFdRT3dxVUhQUmJMRTVRYktJYnNDQkFUQzI5SXB3NUxHLXRET0VQMw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHRHbVhyS25pS2tLeDRTS196TDhHQy1XUjJnUEtPRjhMRUM1bW9yeUh4U2hxVnk3amVFNXVyblJHWG9weUpJMFFTTTBralJtRU5xWkdCZDY1dTI2VDRqRXNhdlZvUGlDazk3UV9RN2ZEcGhOMG1TajUwUXJad1AtZUJNQnRnRkZlbnpJRnI1SzZwZHFEbHVlWnRwZ2NZRjk5RV9RRFVuank4RnlMMFdRT3dxVUhQUmJMRTVRYktJYnNDQkFUQzI5SXB3NUxHLXRET0VQMw?oc=5",
+          "publishedAt": "2026-05-22T07:00:00Z",
+          "displayedAt": "2026-05-22T07:00:00Z"
+        },
+        {
           "title": "Second batch of UFO files set to be released after lawmaker teased ‘Holy Crap’ moment",
           "source": "Fox News",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONmJQXzBVTDBVc0ZtX080YjRVRHNxbEVHUnJ0anlYc2p3amtPSHBucVAtY3lHY09GM2w1RkFpQ1RES1VUWHdNbThET2tKMFlNNXVkdEtfRW1yXzVmeVU5OTNRc1QyVGowOGRicDc3M3RHTm04Y0FXLTZDMkFCb1lVZnN0eldVbGIwQ2k0S3JMSTBuRkxkcVBzQktGY9IBoAFBVV95cUxQbHJFclV3NG54THkzdjdmSXJpQkh3T1hTUU94UUxHOEhkWTFZUDNsUW83cTgybTgyOGh4cHdDcjRSa0lQa056X3VYUEg5UUM3ME1XbzhQSmFjZERKU2thVE9KOFJZa3JpaW9XN2NzaHpiUXJvR1Q5UnpkeEFjdU5kc2l0OHlmOHJxNXNTVWM0dGtXTUFPQlJnZ19GbTNoMXRv?oc=5",
@@ -171,12 +195,12 @@
         "Department of War Publishes Second Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
         "US releases second batch of government declassified UFO files",
         "Department of War Publishes Second Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
-        "Flying saucers over nuclear bases, supersonic flights & “biological samples”: What declassified US files reveal about UFOs",
-        "Pentagon releases eighth batch of UFO files with new videos: What to know",
         "Pentagon releases eighth batch of declassified UFO files including a 1952 CIA flying saucer evaluation report",
         "Three More Military UFO Videos Declassified by Trump Admin",
         "UFO Disclosure 2026: Department Of War Releases 7th Batch Of Files; Here's How To Access",
-        "Watch: Pentagon Releases New Batch of UFO Files"
+        "Watch: Pentagon Releases New Batch of UFO Files",
+        "Pentagon releases sixth batch of declassified UFO files including video of swarm of objects over Utah in 1952",
+        "Pentagon Releases New Batch of UFO Files"
       ],
       "quality": 100,
       "qualityBreakdown": [
@@ -207,8 +231,8 @@
         },
         {
           "label": "Mehrere Quellen",
-          "points": 95,
-          "text": "20 Quellen im aktuellen Feed."
+          "points": 110,
+          "text": "23 Quellen im aktuellen Feed."
         }
       ],
       "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
@@ -216,7 +240,7 @@
         "RADAR"
       ],
       "sourceQuality": 100,
-      "displayedAt": "2026-11-29T18:57:36Z",
+      "displayedAt": "2026-11-30T12:31:28Z",
       "sourceDisplayedAt": "2026-11-10T18:22:56Z",
       "translation": {
         "en": {
@@ -227,7 +251,7 @@
         },
         "de": {
           "title": "Das Kriegsministerium veröffentlicht die siebte Veröffentlichung von Dateien zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
-          "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert ist und dass nach und nach weitere Dateien veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
+          "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert bleibt und dass weitere Dateien fortlaufend veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
           "sourceHash": "4bb758d01ddb20b33b3a9e479df8b0c1850065d6",
           "provider": "google"
         }
@@ -334,7 +358,8 @@
       },
       "sourceQuality": 45,
       "displayedAt": "2026-11-23T11:25:58Z",
-      "sourceDisplayedAt": "2026-11-23T11:25:58Z"
+      "sourceDisplayedAt": "2026-11-23T11:25:58Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "david-grusch-lawsuit-judge-sides-with-pentagon-in-foia-case",
@@ -707,6 +732,52 @@
       "sourceDisplayedAt": "2026-11-27T11:31:14Z"
     },
     {
+      "id": "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting",
+      "title": "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
+      "source": "KUTV",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjJKdHk4X295cGJ1andNLTZaQnJxLVZQenZvYkZ3aVJrWFMxVDhxNjNSZjMwNUM0VFI1QkZnaGRRNXE3LVVOY2hPakNvZVNIZWRQcHlyeHBlRjFXRld0eHI3ckxvc21GY0Z4d1BOc3FheWNPaWhKTzZxTmZKWnA1eE5YeVh1Vk1ROUxQQUZOck9OdXp4NnlKaGZlamNyWUI4Uk1mQnhoOGNQM3M?oc=5",
+      "date": "2026-11-20",
+      "publishedAt": "2026-11-20T08:00:00Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 45,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "SIGHTING als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "SIGHTING"
+      ],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 45,
+      "displayedAt": "2026-11-30T12:31:28Z",
+      "sourceDisplayedAt": "2026-11-30T12:31:28Z",
+      "sourceIsNew": true
+    },
+    {
       "id": "are-jellyfish-ufo-videos-real",
       "title": "Are 'jellyfish UFO' videos real?",
       "source": "Snopes",
@@ -811,7 +882,7 @@
       "source": "Cybernews",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BckJnRlVIMXN6Nm9xQXpjNEo3MEw4NmdGZTk4VV95RDVncUg2UVdXRHIxV0R6UXBWZ0hSZlhkYzFGTGhqZE53VUVXdU94VGRZeTV5QkhRTldWSTZkcGQwNl9FcDFEcC1MbmlaNTBVanBIZWF6?oc=5",
       "date": "2026-11-19",
-      "publishedAt": "2026-11-19T08:06:30Z",
+      "publishedAt": "2026-11-19T08:00:00Z",
       "summary": "",
       "mentions": 1,
       "otherSources": [],
@@ -837,50 +908,16 @@
       "sourceQuality": 40,
       "displayedAt": "2026-11-27T11:31:14Z",
       "sourceDisplayedAt": "2026-11-27T11:31:14Z"
-    },
-    {
-      "id": "sighting-viral-video-people-claim-they-have-seen-pterodactyl-that-died-with-the-dinosaurs-in-mexico-forget-the-jellyfish-ufo",
-      "title": "Viral video: People claim they have seen pterodactyl, that died with the dinosaurs, in Mexico. 'Forget the Jellyfish UFO...'",
-      "source": "WION",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1J1eW9wRGx1LW5qeTI1SlBxQ2VjZ0FhbjhkcEdOLTVxcnBhOG5iNnRyc29iRU9NVkFxeGh2eGlCSjhiRVIwZ3drVEo4YjRDZE9Xd0tXcGJIUHZITzlKVG10ZGR5Tzh1OXRiX21TUGVmWm83Q3Y1bGo0UnhLYk9Dc2xLME05R0VIOFVxR29oVldDR1VpeUNqOXNYTkF2dGN0bm84TkxhbzlvWE82YWlNdTdJd2fSAboBQVVfeXFMTjhZeDhHOHVMNmFOWFFUMlVCclNZX0N4UEw4NkNIXzJFbDg3VEJZemhhWWZzVW5xeHoxSmFOaTQ0NU1odUdlOGZYcU5JRFN3eGRBcUxWVkZMWThNN0k3MEFPOGd0WjhMN2NZRmZDUnphZUUxNTZFU1V4MUpobE0yT2I5MW53Vk1tQ1FuSDNlVXBtYmE1MVdZY1FtdmdvLUtIemliZlA3QV9ONkNVUHJIa3cwbVRCNDBVUE5B?oc=5",
-      "date": "2026-11-16",
-      "publishedAt": "2026-11-16T04:58:00Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 40,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 40,
-      "displayedAt": "2026-11-17T11:16:38Z",
-      "sourceDisplayedAt": "2026-11-17T11:16:38Z",
-      "retainedFromPreviousScan": true
     }
   ],
   "summaries": {
     "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future."
   },
   "notificationBatch": {
-    "timestamp": "2026-11-29T18:57:36Z",
+    "timestamp": "2026-11-30T12:31:28Z",
     "ids": [
       "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
-      "david-grusch-lawsuit-judge-sides-with-pentagon-in-foia-case"
+      "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting"
     ],
     "articles": [
       {
@@ -889,26 +926,26 @@
         "source": "U.S. Department of War (.gov)"
       },
       {
-        "id": "david-grusch-lawsuit-judge-sides-with-pentagon-in-foia-case",
-        "title": "David Grusch Lawsuit: Judge Sides With Pentagon in FOIA Case",
-        "source": "Curiosmos"
+        "id": "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting",
+        "title": "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
+        "source": "KUTV"
       }
     ]
   },
   "scanMeta": {
-    "broadArticles": 267,
-    "broadTopics": 120,
-    "notificationArticles": 2,
-    "notificationTopics": 2,
-    "newNotificationTopics": 1,
+    "broadArticles": 389,
+    "broadTopics": 190,
+    "notificationArticles": 0,
+    "notificationTopics": 0,
+    "newNotificationTopics": 0,
     "appTopics": 15,
     "retentionDays": 14,
     "summaryPolicy": "Only article-content summaries are app-eligible; metadata/headline fallback text is rejected later by summary_quality_gate.py.",
     "filters": "UAP relevance plus entertainment/gaming/fiction exclusion",
     "quality": "Exact point breakdown per article: UAP relevance, official institutions, source trust, independent source count, topic clustering",
-    "splitUnrelatedGroupedSources": 4,
+    "splitUnrelatedGroupedSources": 6,
     "splitGroupedSourcesPolicy": "specific_story_signature_or_title_description_summary_similarity_before_enrichment_v7",
-    "regroupedTopics": 5,
+    "regroupedTopics": 4,
     "topicRegrouping": "title_summary_story_signature_v8_distinctive_moon_uap",
     "topicGroupingPolicy": "specific_story_signature_or_title_summary_similarity; broad_disclosure_terms_do_not_group_ukraine_japan_us_file_release_or_avi_moon_lights",
     "normalizedClusters": "generic_story_similarity_v3_dedupe_summary",
@@ -981,6 +1018,12 @@
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
+          "id": "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting",
+          "title": "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
+          "source": "KUTV",
+          "reason": "missing_or_mismatched_article_content_summary"
+        },
+        {
           "id": "are-jellyfish-ufo-videos-real",
           "title": "Are 'jellyfish UFO' videos real?",
           "source": "Snopes",
@@ -1003,34 +1046,24 @@
           "title": "White House UAP advisor says aliens may not stop work",
           "source": "Cybernews",
           "reason": "missing_or_mismatched_article_content_summary"
-        },
-        {
-          "id": "sighting-viral-video-people-claim-they-have-seen-pterodactyl-that-died-with-the-dinosaurs-in-mexico-forget-the-jellyfish-ufo",
-          "title": "Viral video: People claim they have seen pterodactyl, that died with the dinosaurs, in Mexico. 'Forget the Jellyfish UFO...'",
-          "source": "WION",
-          "reason": "missing_or_mismatched_article_content_summary"
         }
       ]
     },
     "finalFeedIntegrity": {
       "policy": "prune_unrelated_sources_merge_same_story_recalculate_quality_v12_lake_huron_la_sighting_signatures",
-      "inputArticles": 19,
-      "outputArticles": 18,
+      "inputArticles": 18,
+      "outputArticles": 17,
       "preservedSourceSummaries": 1
     },
     "finalAppFeedContract": {
       "policy": "display_ready_feed_v4_keep_war_release_source_summary",
-      "inputArticles": 18,
-      "outputArticles": 18,
-      "missingSummaries": 17,
+      "inputArticles": 17,
+      "outputArticles": 17,
+      "missingSummaries": 16,
       "sort": "quality_desc_then_publishedAt_desc",
       "summary": "article_content_summary_preferred_missing_summary_placeholder_allowed",
       "newBadge": "displayedAt_24h_window",
       "notification": "new_visible_topics_or_new_sources_inside_visible_topics"
-    },
-    "sightingFileReleaseSeparation": {
-      "policy": "keep_sighting_reports_separate_from_document_file_releases_v2_clear_stale_summary_quality",
-      "updatedArticles": 1
     },
     "warReleaseSummaryGuard": {
       "policy": "department_of_war_pursue_release_summary_from_release_page_v4_second_batch_clusters",
@@ -1044,15 +1077,15 @@
     },
     "relatedSourceBackfill": {
       "policy": "same_story_google_news_and_official_source_backfill_v2_strict_existing_sources",
-      "updatedTopics": 7,
-      "addedSources": 111,
+      "updatedTopics": 5,
+      "addedSources": 75,
       "maxSourcesPerArticle": 18
     },
     "fileReleaseConsolidation": {
       "policy": "second_uap_file_release_single_visible_topic_v5_direct_release_primary_only",
       "primaryId": "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
-      "sources": 18,
-      "cleanedArticles": 4,
+      "sources": 23,
+      "cleanedArticles": 2,
       "removedDuplicateTopics": 2,
       "staleSummariesCleared": 0,
       "rejectedArticleSources": 0,
@@ -1074,14 +1107,14 @@
     },
     "retainedAppArticles": {
       "policy": "visible_app_articles_retained_for_14_days_after_final_cluster_cleanup_v4_merge_same_story_retained_duplicates",
-      "archiveCandidates": 14,
+      "archiveCandidates": 15,
       "currentBeforeRestore": 14,
       "restoredArticles": 1,
       "blockedUnreachableTitles": 0,
       "mergedDuplicateVisibleArticles": 0,
       "retentionDays": 14,
       "restoredTitles": [
-        "Viral video: People claim they have seen pterodactyl, that died with the dinosaurs, in Mexico. 'Forget the Jellyfish UFO...'"
+        "Pentagon UFO Files 2026: Pentagon UFO Files Reveal a 1956 Encounter That Lasted Minutes – The Pilot Saw Something Strange, But Other Radar Systems Saw Nothing"
       ]
     },
     "finalFeedSourceConsistency": {
@@ -1094,7 +1127,7 @@
     "sourceNewBadge": {
       "policy": "source_displayedAt_24h_window",
       "updatedTopics": 15,
-      "newSources": 3
+      "newSources": 7
     },
     "newMarkerNormalization": {
       "policy": "new_only_for_notification_topics_or_sources_new_vs_previous_feed",
@@ -1105,10 +1138,10 @@
     "finalNewEvents": {
       "policy": "new_marker_for_stable_topics_or_sources_not_seen_before_v2_ignore_rss_date_resurface",
       "notifications": 2,
-      "freshSources": 2,
-      "correctedOldSourceMarkers": 2,
+      "freshSources": 3,
+      "correctedOldSourceMarkers": 4,
       "resurfacedSeenItemsSuppressed": 0,
-      "seededSeenFromPreviousFeed": 46
+      "seededSeenFromPreviousFeed": 50
     }
   },
   "translations": {
@@ -1121,7 +1154,7 @@
       },
       "de": {
         "title": "Das Kriegsministerium veröffentlicht die siebte Veröffentlichung von Dateien zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
-        "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert ist und dass nach und nach weitere Dateien veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
+        "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert bleibt und dass weitere Dateien fortlaufend veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
         "sourceHash": "4bb758d01ddb20b33b3a9e479df8b0c1850065d6",
         "provider": "google"
       }
