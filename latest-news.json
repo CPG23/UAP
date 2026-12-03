@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T08:22:15Z",
+  "timestamp": "2026-12-03T01:11:46Z",
   "articles": [
     {
       "id": "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
@@ -9,7 +9,7 @@
       "date": "2026-11-28",
       "publishedAt": "2026-10-23T07:00:00Z",
       "summary": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future.",
-      "mentions": 22,
+      "mentions": 23,
       "otherSources": [
         {
           "title": "Pentagon releases declassified UFO files from various federal agencies - ABC News",
@@ -42,6 +42,14 @@
           "url": "https://www.war.gov/News/Releases/Release/Article/4499305/department-of-war-publishes-second-release-of-unidentified-anomalous-phenomena/",
           "publishedAt": "2026-05-22T00:00:00Z",
           "displayedAt": "2026-05-22T00:00:00Z"
+        },
+        {
+          "title": "Flying saucers over nuclear bases, supersonic flights & “biological samples”: What declassified US files reveal about UFOs",
+          "source": "ProtoThema English",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQjBucUZweEV6TWVUSkpnMkM2RWY4MlR6b0M0U0JHR1hGVkNVbjNBYWp6cWZGbDd1RGIyd2hKUG4ycUpSRnJZNjFBUXBNSkRNTEhRTW5CRkJsTzFkV1RqalNiQ25ESTFxaGFTMXJRemZlbjVrMjRHblRvajJtWFF3RER0cmVZazNPNDYzTkdQS252UXZRS1doNUlGbU00NzRZZEFubU1zZllsRGxqLWtnSmY2eFEzaG04TzdNTHh0dldJakVyNm00a1VNSzB6eHV3Q3VUWUJ5bHllWTNTbVEzaGlNelZRUkdX?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQjBucUZweEV6TWVUSkpnMkM2RWY4MlR6b0M0U0JHR1hGVkNVbjNBYWp6cWZGbDd1RGIyd2hKUG4ycUpSRnJZNjFBUXBNSkRNTEhRTW5CRkJsTzFkV1RqalNiQ25ESTFxaGFTMXJRemZlbjVrMjRHblRvajJtWFF3RER0cmVZazNPNDYzTkdQS252UXZRS1doNUlGbU00NzRZZEFubU1zZllsRGxqLWtnSmY2eFEzaG04TzdNTHh0dldJakVyNm00a1VNSzB6eHV3Q3VUWUJ5bHllWTNTbVEzaGlNelZRUkdX?oc=5",
+          "publishedAt": "2026-11-28T18:04:00Z",
+          "displayedAt": "2026-11-28T18:04:00Z"
         },
         {
           "title": "Pentagon releases eighth batch of declassified UFO files including a 1952 CIA flying saucer evaluation report",
@@ -132,12 +140,12 @@
           "displayedAt": "2026-08-07T07:00:00Z"
         },
         {
-          "title": "Pentagon releases new batch of UFO files: \"Did you see that?\"",
-          "source": "CBS News",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUmNEV0xYRkJLWDh6QmdBbXU5Rnl1NG1yLU8tMGdFTUp1R1hoT2N3Mm8tSUYxOG5PVnRXMDlDSUdGdGoyQzA2Z3pnRElHOFdLWm5LN2V1VWpEV2QxOWlLc3oyd0IwMWxqOUpRTEJDZXdyUHlGLXIxLXQtV21leDB2M1J1MWtKck5tTVRucHJhMkwxS0dlVXlOSHJ6Nzg?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUmNEV0xYRkJLWDh6QmdBbXU5Rnl1NG1yLU8tMGdFTUp1R1hoT2N3Mm8tSUYxOG5PVnRXMDlDSUdGdGoyQzA2Z3pnRElHOFdLWm5LN2V1VWpEV2QxOWlLc3oyd0IwMWxqOUpRTEJDZXdyUHlGLXIxLXQtV21leDB2M1J1MWtKck5tTVRucHJhMkwxS0dlVXlOSHJ6Nzg?oc=5",
-          "publishedAt": "2026-08-07T07:00:00Z",
-          "displayedAt": "2026-08-07T07:00:00Z"
+          "title": "Declassified UAP files spotlight San Diego sightings",
+          "source": "FOX 5 San Diego & KUSI News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2ZnN0cza0duYnBwNy1teWNNeUZpQWVxSEFaOEVfWkVpRUM1clZtWmhPYUQxdU51aS1ZU29Wak9pTmljWFVKdi1zZ1lEVUV2cDUtZVRGS1huUnFKbnRuRk9pNE1QQTZSNVctMDBSRF8xTUJlX3RHcTlJd2xzeERHRTBYRl9STGhKUkFsdzNGblBWWTNXT1BVaDVR0gGfAUFVX3lxTE5YTUJQUWtWNkxJWGRrSHhLX1FjWnU2UFlJRFpYVnFwSjRSd0cxZUpjYVVuVkQtRTVPeGVGSG9FTVBqRmVCUDJELVY4R25yN0wxeHUwMFRFRnB4NndreWlkakxIYUQ3aV83QkRYeDRxT2pBeVd1alNlbzFaRWdlekZCVWVwTG1jMXh3R0hNbTUwREpqalBPVF8wbHVSZXRlSQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2ZnN0cza0duYnBwNy1teWNNeUZpQWVxSEFaOEVfWkVpRUM1clZtWmhPYUQxdU51aS1ZU29Wak9pTmljWFVKdi1zZ1lEVUV2cDUtZVRGS1huUnFKbnRuRk9pNE1QQTZSNVctMDBSRF8xTUJlX3RHcTlJd2xzeERHRTBYRl9STGhKUkFsdzNGblBWWTNXT1BVaDVR0gGfAUFVX3lxTE5YTUJQUWtWNkxJWGRrSHhLX1FjWnU2UFlJRFpYVnFwSjRSd0cxZUpjYVVuVkQtRTVPeGVGSG9FTVBqRmVCUDJELVY4R25yN0wxeHUwMFRFRnB4NndreWlkakxIYUQ3aV83QkRYeDRxT2pBeVd1alNlbzFaRWdlekZCVWVwTG1jMXh3R0hNbTUwREpqalBPVF8wbHVSZXRlSQ?oc=5",
+          "publishedAt": "2026-05-24T07:00:00Z",
+          "displayedAt": "2026-05-24T07:00:00Z"
         },
         {
           "title": "Pentagon releases new batch of declassified UFO files",
@@ -185,12 +193,12 @@
         "Department of War Publishes Second Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
         "US releases second batch of government declassified UFO files",
         "Department of War Publishes Second Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
+        "Flying saucers over nuclear bases, supersonic flights & “biological samples”: What declassified US files reveal about UFOs",
         "Pentagon releases eighth batch of declassified UFO files including a 1952 CIA flying saucer evaluation report",
         "Three More Military UFO Videos Declassified by Trump Admin",
         "Pentagon releases new UFO files on U.S. military sites",
         "UFO Disclosure 2026: Department Of War Releases 7th Batch Of Files; Here's How To Access",
-        "Watch: Pentagon Releases New Batch of UFO Files",
-        "Pentagon releases sixth batch of declassified UFO files including video of swarm of objects over Utah in 1952"
+        "Watch: Pentagon Releases New Batch of UFO Files"
       ],
       "quality": 100,
       "qualityBreakdown": [
@@ -221,8 +229,8 @@
         },
         {
           "label": "Mehrere Quellen",
-          "points": 105,
-          "text": "22 Quellen im aktuellen Feed."
+          "points": 110,
+          "text": "23 Quellen im aktuellen Feed."
         }
       ],
       "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
@@ -406,62 +414,6 @@
       "sourceQuality": 64,
       "displayedAt": "2026-11-29T18:57:36Z",
       "sourceDisplayedAt": "2026-11-29T18:57:36Z"
-    },
-    {
-      "id": "taiwan-military-drill-misrepresented-as-ufo-battle-video",
-      "title": "Taiwan military drill misrepresented as UFO battle video",
-      "source": "Thai PBS",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fZFBNTldCQ3ljcjJRUUtFaUpYQ0QwTW05aTN5YWtZZGVSLW01U3FCYmh2M2RLaW4xUUpFNVdtZ2wtbUQyY2UtdEQySXcyalU3eEFxeGdHZi1VcWFRRXc?oc=5",
-      "date": "2026-11-18",
-      "publishedAt": "2026-11-18T16:58:17Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 58,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 3,
-          "text": "MILITARY als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Offiziell",
-          "points": 4,
-          "text": "MILITARY als offizieller Kontext erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 2,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Quelle",
-          "points": 9,
-          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "MILITARY"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 58,
-      "displayedAt": "2026-11-25T20:18:28Z",
-      "sourceDisplayedAt": "2026-11-25T20:18:28Z",
-      "retainedFromPreviousScan": true
     },
     {
       "id": "uap-disclosure-act-2026-will-it-survive-the-final-ndaa",
@@ -931,31 +883,32 @@
       },
       "sourceQuality": 40,
       "displayedAt": "2026-11-27T11:31:14Z",
-      "sourceDisplayedAt": "2026-11-27T11:31:14Z"
+      "sourceDisplayedAt": "2026-11-27T11:31:14Z",
+      "retainedFromPreviousScan": true
     }
   ],
   "summaries": {
     "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future."
   },
   "notificationBatch": {
-    "timestamp": "2026-12-02T08:22:15Z",
+    "timestamp": "2026-12-03T01:11:46Z",
     "ids": [],
     "articles": []
   },
   "scanMeta": {
-    "broadArticles": 230,
-    "broadTopics": 127,
+    "broadArticles": 331,
+    "broadTopics": 168,
     "notificationArticles": 0,
     "notificationTopics": 0,
     "newNotificationTopics": 0,
-    "appTopics": 16,
+    "appTopics": 15,
     "retentionDays": 14,
     "summaryPolicy": "Only article-content summaries are app-eligible; metadata/headline fallback text is rejected later by summary_quality_gate.py.",
     "filters": "UAP relevance plus entertainment/gaming/fiction exclusion",
     "quality": "Exact point breakdown per article: UAP relevance, official institutions, source trust, independent source count, topic clustering",
-    "splitUnrelatedGroupedSources": 8,
+    "splitUnrelatedGroupedSources": 6,
     "splitGroupedSourcesPolicy": "specific_story_signature_or_title_description_summary_similarity_before_enrichment_v7",
-    "regroupedTopics": 6,
+    "regroupedTopics": 5,
     "topicRegrouping": "title_summary_story_signature_v8_distinctive_moon_uap",
     "topicGroupingPolicy": "specific_story_signature_or_title_summary_similarity; broad_disclosure_terms_do_not_group_ukraine_japan_us_file_release_or_avi_moon_lights",
     "normalizedClusters": "generic_story_similarity_v3_dedupe_summary",
@@ -963,26 +916,20 @@
     "qualityBalance": "source_strength_event_type_v1",
     "summaryRepair": {
       "policy": "repair_after_cluster_normalization_v7_reuse_same_story_summary",
-      "attempts": 15,
+      "attempts": 14,
       "repaired": 0,
       "fallbackRepaired": 0,
-      "missing": 15
+      "missing": 14
     },
     "summaryQualityGate": {
       "policy": "reject_extraction_noise_and_cross_article_summary_mismatches_v4",
-      "kept": 16,
-      "missing": 15,
+      "kept": 15,
+      "missing": 14,
       "missingItems": [
         {
           "id": "david-grusch-lawsuit-judge-sides-with-pentagon-in-foia-case",
           "title": "David Grusch Lawsuit: Judge Sides With Pentagon in FOIA Case",
           "source": "Curiosmos",
-          "reason": "missing_or_mismatched_article_content_summary"
-        },
-        {
-          "id": "taiwan-military-drill-misrepresented-as-ufo-battle-video",
-          "title": "Taiwan military drill misrepresented as UFO battle video",
-          "source": "Thai PBS",
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
@@ -1067,7 +1014,7 @@
     },
     "finalFeedIntegrity": {
       "policy": "prune_unrelated_sources_merge_same_story_recalculate_quality_v12_lake_huron_la_sighting_signatures",
-      "inputArticles": 17,
+      "inputArticles": 16,
       "outputArticles": 16,
       "preservedSourceSummaries": 1
     },
@@ -1087,21 +1034,21 @@
     },
     "finalVisibleSummarySync": {
       "policy": "validated_summaries_then_source_count_quality_date_sort_v3",
-      "updatedArticles": 15,
-      "clearedTranslations": 15,
+      "updatedArticles": 14,
+      "clearedTranslations": 14,
       "reorderedBySourceCount": true
     },
     "relatedSourceBackfill": {
       "policy": "same_story_google_news_and_official_source_backfill_v2_strict_existing_sources",
-      "updatedTopics": 5,
-      "addedSources": 75,
+      "updatedTopics": 6,
+      "addedSources": 90,
       "maxSourcesPerArticle": 18
     },
     "fileReleaseConsolidation": {
       "policy": "second_uap_file_release_single_visible_topic_v5_direct_release_primary_only",
       "primaryId": "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
-      "sources": 22,
-      "cleanedArticles": 2,
+      "sources": 20,
+      "cleanedArticles": 3,
       "removedDuplicateTopics": 2,
       "staleSummariesCleared": 0,
       "rejectedArticleSources": 0,
@@ -1109,30 +1056,30 @@
     },
     "finalClusterGuard": {
       "policy": "title_summary_cluster_guard_v3_linear_source_scoring",
-      "inputArticles": 13,
-      "outputArticles": 13,
+      "inputArticles": 12,
+      "outputArticles": 12,
       "mergedTopics": 0,
       "prunedSources": 0,
       "clearedSummaries": 0
     },
     "unreachableArticleFilter": {
       "policy": "remove_unavailable_source_pages_before_retention_v1",
-      "inputArticles": 13,
+      "inputArticles": 12,
       "removedArticles": 0,
       "removedTitles": []
     },
     "retainedAppArticles": {
       "policy": "visible_app_articles_retained_for_14_days_after_final_cluster_cleanup_v4_merge_same_story_retained_duplicates",
-      "archiveCandidates": 17,
-      "currentBeforeRestore": 13,
+      "archiveCandidates": 16,
+      "currentBeforeRestore": 12,
       "restoredArticles": 3,
       "blockedUnreachableTitles": 0,
       "mergedDuplicateVisibleArticles": 0,
       "retentionDays": 14,
       "restoredTitles": [
         "Pentagon UFO Files 2026: Pentagon UFO Files Reveal a 1956 Encounter That Lasted Minutes – The Pilot Saw Something Strange, But Other Radar Systems Saw Nothing",
-        "Taiwan military drill misrepresented as UFO battle video",
-        "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting"
+        "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
+        "White House UAP advisor says aliens may not stop work"
       ]
     },
     "finalFeedSourceConsistency": {
@@ -1140,16 +1087,16 @@
       "relocatedAlienGovImmigrationSources": 0,
       "removedUnrelatedAlienGovClusterSources": 0,
       "restoredDepartmentFileReleaseSources": 0,
-      "articlesRefreshed": 16
+      "articlesRefreshed": 15
     },
     "sourceNewBadge": {
       "policy": "source_displayedAt_24h_window",
-      "updatedTopics": 16,
-      "newSources": 3
+      "updatedTopics": 15,
+      "newSources": 1
     },
     "newMarkerNormalization": {
       "policy": "new_only_for_notification_topics_or_sources_new_vs_previous_feed",
-      "correctedExistingTopics": 15,
+      "correctedExistingTopics": 14,
       "newTopics": 1,
       "topicsWithNewSources": 1
     },
@@ -1159,7 +1106,7 @@
       "freshSources": 0,
       "correctedOldSourceMarkers": 2,
       "resurfacedSeenItemsSuppressed": 0,
-      "seededSeenFromPreviousFeed": 56
+      "seededSeenFromPreviousFeed": 53
     }
   },
   "translations": {
