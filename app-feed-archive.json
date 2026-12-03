@@ -1,7 +1,66 @@
 {
-  "timestamp": "2026-12-03T01:11:46Z",
+  "timestamp": "2026-12-03T13:01:28Z",
   "retentionDays": 14,
   "articles": [
+    {
+      "id": "uap-materials-that-challenge-biology-congress-wants-answers",
+      "title": "UAP materials that challenge biology? Congress wants answers",
+      "source": "NewsNation",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjhSWEstZm5VSHYzRTdrTkJQellsTTZmejFwX053bV9IV2NfR3BGN1FfUkZMZDhjZkFDMUMwaVRoR1RTMXhFX25yLVpTeWNQc19US2tQUGhzc1VBWEJ5R1VkMjcwYkx1dEpGZWE0SU9YMnJ4eElzcFBUMk9xbVNBM2JlRXlTTHM0WHfSAY8BQVVfeXFMUDM5VThuNXpGWkl2Y09haF94ak5SMjNjYnpJZmdGalJXVDBkX1FGRTlJSlRyaFpjUnBCU1NrQ043SWVxeDRaOG9SMlIycFJybEZEX05UT1EzY1NPVkNvVTA4UG13Ui10ZFBYYWZFemdwTFVhTDg1QjVuVUdNQ3RRQjQ4ZlNtSWxOQ3pNUzVYNXc?oc=5",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T08:18:11Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 64,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "CONGRESS als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Offiziell",
+          "points": 4,
+          "text": "CONGRESS als offizieller Kontext erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Quelle",
+          "points": 9,
+          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        },
+        {
+          "label": "Behörde im Titel",
+          "points": 6,
+          "text": "Eine wichtige offizielle Stelle steht direkt im Titel."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "CONGRESS"
+      ],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 64,
+      "displayedAt": "2026-12-03T13:01:28Z"
+    },
     {
       "id": "david-grusch-lawsuit-judge-sides-with-pentagon-in-foia-case",
       "title": "David Grusch Lawsuit: Judge Sides With Pentagon in FOIA Case",
@@ -327,16 +386,76 @@
       "displayedAt": "2026-11-22T02:49:15Z"
     },
     {
-      "id": "watch-us-declassifies-more-ufo-footage-filmed-in-the-middle-east",
-      "title": "Watch: US declassifies more UFO footage filmed in the Middle East",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rQmVxNEtkTDdERi12VHJ5SVNXNmsxajlValo5T3BUTzFXYlluRW9YR3hGWWFWTGI2QXdMcHdCcTlwcnctblVBVnlpeGphWmFzZUpJemJuZ2RsM2M?oc=5",
-      "date": "2026-11-20",
+      "id": "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting",
+      "title": "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
+      "source": "KUTV",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjJKdHk4X295cGJ1andNLTZaQnJxLVZQenZvYkZ3aVJrWFMxVDhxNjNSZjMwNUM0VFI1QkZnaGRRNXE3LVVOY2hPakNvZVNIZWRQcHlyeHBlRjFXRld0eHI3ckxvc21GY0Z4d1BOc3FheWNPaWhKTzZxTmZKWnA1eE5YeVh1Vk1ROUxQQUZOck9OdXp4NnlKaGZlamNyWUI4Uk1mQnhoOGNQM3M?oc=5",
+      "date": "2026-11-28",
       "publishedAt": "2026-11-20T08:00:00Z",
       "summary": "",
       "mentions": 1,
       "otherSources": [],
       "clusterTitles": [],
+      "quality": 54,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "RADAR als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Quelle",
+          "points": 9,
+          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "declassified",
+        "files"
+      ],
+      "sourceQuality": 54,
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "displayedAt": "2026-11-30T12:31:28Z"
+    },
+    {
+      "id": "watch-us-declassifies-more-ufo-footage-filmed-in-the-middle-east",
+      "title": "Watch: US declassifies more UFO footage filmed in the Middle East",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6cTBkb0JjdFhPNUozZFJXZUl4ZU5LWWd3RzBtTGVEXzZpQ3R0ekhBRzJZMDhJb0hXLXh1TnZWTnV2ZVRtYVFZbFRLT0FtS0hNa1VQSlR1M0M?oc=5",
+      "date": "2026-11-20",
+      "publishedAt": "2026-11-20T08:00:00Z",
+      "summary": "",
+      "mentions": 2,
+      "otherSources": [
+        {
+          "title": "Watch: US declassifies more UFO footage filmed in the Middle East",
+          "source": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rQmVxNEtkTDdERi12VHJ5SVNXNmsxajlValo5T3BUTzFXYlluRW9YR3hGWWFWTGI2QXdMcHdCcTlwcnctblVBVnlpeGphWmFzZUpJemJuZ2RsM2M?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rQmVxNEtkTDdERi12VHJ5SVNXNmsxajlValo5T3BUTzFXYlluRW9YR3hGWWFWTGI2QXdMcHdCcTlwcnctblVBVnlpeGphWmFzZUpJemJuZ2RsM2M?oc=5",
+          "publishedAt": "2026-11-20T08:00:00Z"
+        }
+      ],
+      "clusterTitles": [
+        "Watch: US declassifies more UFO footage filmed in the Middle East"
+      ],
       "quality": 49,
       "qualityBreakdown": [
         {
@@ -361,7 +480,7 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 49,
-      "displayedAt": "2026-11-27T11:31:14Z"
+      "displayedAt": "2026-12-03T13:01:28Z"
     },
     {
       "id": "sighting-pentagon-ufo-files-2026-pentagon-ufo-files-reveal-a-1956-encounter-that-lasted-minutes-the-pilot-saw-something-strange-but-other-radar-systems-saw-nothing",
@@ -411,52 +530,6 @@
       "sourceQuality": 45,
       "displayedAt": "2026-11-23T11:25:58Z",
       "sourceDisplayedAt": "2026-11-23T11:25:58Z",
-      "retainedFromPreviousScan": true
-    },
-    {
-      "id": "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting",
-      "title": "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
-      "source": "KUTV",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjJKdHk4X295cGJ1andNLTZaQnJxLVZQenZvYkZ3aVJrWFMxVDhxNjNSZjMwNUM0VFI1QkZnaGRRNXE3LVVOY2hPakNvZVNIZWRQcHlyeHBlRjFXRld0eHI3ckxvc21GY0Z4d1BOc3FheWNPaWhKTzZxTmZKWnA1eE5YeVh1Vk1ROUxQQUZOck9OdXp4NnlKaGZlamNyWUI4Uk1mQnhoOGNQM3M?oc=5",
-      "date": "2026-11-20",
-      "publishedAt": "2026-11-20T08:00:00Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 45,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 3,
-          "text": "SIGHTING als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 2,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "SIGHTING"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 45,
-      "displayedAt": "2026-11-30T12:31:28Z",
-      "sourceDisplayedAt": "2026-11-30T12:31:28Z",
       "retainedFromPreviousScan": true
     },
     {
@@ -586,40 +659,6 @@
       },
       "sourceQuality": 40,
       "displayedAt": "2026-11-20T10:39:46Z"
-    },
-    {
-      "id": "program-white-house-uap-advisor-says-aliens-may-not-stop-work",
-      "title": "White House UAP advisor says aliens may not stop work",
-      "source": "Cybernews",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BckJnRlVIMXN6Nm9xQXpjNEo3MEw4NmdGZTk4VV95RDVncUg2UVdXRHIxV0R6UXBWZ0hSZlhkYzFGTGhqZE53VUVXdU94VGRZeTV5QkhRTldWSTZkcGQwNl9FcDFEcC1MbmlaNTBVanBIZWF6?oc=5",
-      "date": "2026-11-19",
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 40,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 40,
-      "displayedAt": "2026-11-27T11:31:14Z",
-      "sourceDisplayedAt": "2026-11-27T11:31:14Z",
-      "retainedFromPreviousScan": true
     }
   ]
 }
