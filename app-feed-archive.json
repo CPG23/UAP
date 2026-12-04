@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T03:40:08Z",
+  "timestamp": "2026-12-04T19:31:19Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -386,111 +386,6 @@
       "displayedAt": "2026-11-22T02:49:15Z"
     },
     {
-      "id": "watch-us-declassifies-more-ufo-footage-filmed-in-the-middle-east",
-      "title": "Watch: US declassifies more UFO footage filmed in the Middle East",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6cTBkb0JjdFhPNUozZFJXZUl4ZU5LWWd3RzBtTGVEXzZpQ3R0ekhBRzJZMDhJb0hXLXh1TnZWTnV2ZVRtYVFZbFRLT0FtS0hNa1VQSlR1M0M?oc=5",
-      "date": "2026-11-20",
-      "publishedAt": "2026-11-20T08:00:00Z",
-      "summary": "",
-      "mentions": 2,
-      "otherSources": [
-        {
-          "title": "Watch: US declassifies more UFO footage filmed in the Middle East",
-          "source": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rQmVxNEtkTDdERi12VHJ5SVNXNmsxajlValo5T3BUTzFXYlluRW9YR3hGWWFWTGI2QXdMcHdCcTlwcnctblVBVnlpeGphWmFzZUpJemJuZ2RsM2M?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rQmVxNEtkTDdERi12VHJ5SVNXNmsxajlValo5T3BUTzFXYlluRW9YR3hGWWFWTGI2QXdMcHdCcTlwcnctblVBVnlpeGphWmFzZUpJemJuZ2RsM2M?oc=5",
-          "publishedAt": "2026-11-20T08:00:00Z",
-          "displayedAt": "2026-11-20T08:00:00Z"
-        }
-      ],
-      "clusterTitles": [
-        "Watch: US declassifies more UFO footage filmed in the Middle East"
-      ],
-      "quality": 54,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Quelle",
-          "points": 9,
-          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        },
-        {
-          "label": "Mehrere Quellen",
-          "points": 5,
-          "text": "2 Quellen im aktuellen Feed."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 54,
-      "displayedAt": "2026-11-27T11:31:14Z",
-      "sourceDisplayedAt": "2026-12-03T13:01:28Z",
-      "retainedFromPreviousScan": true
-    },
-    {
-      "id": "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting",
-      "title": "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
-      "source": "KUTV",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjJKdHk4X295cGJ1andNLTZaQnJxLVZQenZvYkZ3aVJrWFMxVDhxNjNSZjMwNUM0VFI1QkZnaGRRNXE3LVVOY2hPakNvZVNIZWRQcHlyeHBlRjFXRld0eHI3ckxvc21GY0Z4d1BOc3FheWNPaWhKTzZxTmZKWnA1eE5YeVh1Vk1ROUxQQUZOck9OdXp4NnlKaGZlamNyWUI4Uk1mQnhoOGNQM3M?oc=5",
-      "date": "2026-11-28",
-      "publishedAt": "2026-11-20T08:00:00Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 54,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 3,
-          "text": "RADAR als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 2,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Quelle",
-          "points": 9,
-          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "declassified",
-        "files"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 54,
-      "displayedAt": "2026-11-30T12:31:28Z"
-    },
-    {
       "id": "sighting-pentagon-ufo-files-2026-pentagon-ufo-files-reveal-a-1956-encounter-that-lasted-minutes-the-pilot-saw-something-strange-but-other-radar-systems-saw-nothing",
       "title": "Pentagon UFO Files 2026: Pentagon UFO Files Reveal a 1956 Encounter That Lasted Minutes – The Pilot Saw Something Strange, But Other Radar Systems Saw Nothing",
       "source": "The Sunday Guardian",
@@ -607,7 +502,7 @@
     {
       "id": "are-jellyfish-ufo-videos-real",
       "title": "Are 'jellyfish UFO' videos real?",
-      "source": "Snopes",
+      "source": "Snopes.com",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SMDFTZWhwTWU4LXZSa2FtQXVVbWlBcWYzSlgyemlRak05SXY5N0tSX2o3U3ZybWp3dFdMZnQ0QTBISml3LWVnX2pnU0NvZzFVaThqYUVDNXlEVE00aDRSRzRiTW9ZR0tvQ1Uzbg?oc=5",
       "date": "2026-11-23",
       "publishedAt": "2026-11-23T08:00:00Z",
@@ -635,40 +530,6 @@
       },
       "sourceQuality": 40,
       "displayedAt": "2026-11-24T13:00:37Z"
-    },
-    {
-      "id": "alleged-ufo-sighted-in-portugal",
-      "title": "Alleged UFO sighted in Portugal",
-      "source": "The Portugal News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM2FYa2EzaUI0Sk95dkhRdjVvNzBTR0hPX1d2d0JCcktZYURrSFJMbGhKSVNhMXlqUmVaYzJqX245VUNDUXVQUUlyYmdla194cmRlSXhMMkZkOHYyRlVoaFhRa29CWHJrcHVpYUhxM3Z0NDhod2FNME85ODNHcDhubWg0RE8xdlZEVmJmUWxCSQ?oc=5",
-      "date": "2026-11-20",
-      "publishedAt": "2026-11-20T08:12:04Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 40,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 40,
-      "displayedAt": "2026-11-20T10:39:46Z",
-      "sourceDisplayedAt": "2026-11-20T10:39:46Z",
-      "retainedFromPreviousScan": true
     }
   ]
 }
