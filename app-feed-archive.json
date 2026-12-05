@@ -1,18 +1,28 @@
 {
-  "timestamp": "2026-12-05T11:16:35Z",
+  "timestamp": "2026-12-05T19:00:26Z",
   "retentionDays": 14,
   "articles": [
     {
-      "id": "who-is-jake-barber-the-ufo-whistleblower-now-advising-congress-on-uap",
-      "title": "Who Is Jake Barber? The UFO Whistleblower Now Advising Congress on UAP",
+      "id": "who-is-david-grusch-the-ufo-whistleblower-who-took-his-claims-to-congress",
+      "title": "Who Is David Grusch? The UFO Whistleblower Who Took His Claims to Congress",
       "source": "Curiosmos",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xSENHRjFHTVkwTG0zVU5vUnpHOU9paWZGd084dDRRSEJNSjRPZEV1RTMtN0Z0cUg4a3lwbDJGZ1NtWldBN00wT0Jn?oc=5",
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T13:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sVVY5Ykx2MUw3R1h1WFVyRkVCNmZwa2Q3ek5CV3BuYzZPSXo0R1IxSHEwNmtHTGQtUXc0bzgtdTF0RFdoQVlzWTZOOA?oc=5",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T13:00:00Z",
       "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
+      "mentions": 2,
+      "otherSources": [
+        {
+          "title": "Who Is Jake Barber? The UFO Whistleblower Now Advising Congress on UAP",
+          "source": "Curiosmos",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xSENHRjFHTVkwTG0zVU5vUnpHOU9paWZGd084dDRRSEJNSjRPZEV1RTMtN0Z0cUg4a3lwbDJGZ1NtWldBN00wT0Jn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xSENHRjFHTVkwTG0zVU5vUnpHOU9paWZGd084dDRRSEJNSjRPZEV1RTMtN0Z0cUg4a3lwbDJGZ1NtWldBN00wT0Jn?oc=5",
+          "publishedAt": "2026-12-04T13:00:00Z"
+        }
+      ],
+      "clusterTitles": [
+        "Who Is Jake Barber? The UFO Whistleblower Now Advising Congress on UAP"
+      ],
       "quality": 71,
       "qualityBreakdown": [
         {
@@ -60,7 +70,7 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 71,
-      "displayedAt": "2026-12-05T11:16:35Z"
+      "displayedAt": "2026-12-05T19:00:26Z"
     },
     {
       "id": "uap-materials-that-challenge-biology-congress-wants-answers",
