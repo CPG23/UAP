@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:00:26Z",
+  "timestamp": "2026-12-06T11:02:08Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -17,7 +17,9 @@
           "source": "Curiosmos",
           "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xSENHRjFHTVkwTG0zVU5vUnpHOU9paWZGd084dDRRSEJNSjRPZEV1RTMtN0Z0cUg4a3lwbDJGZ1NtWldBN00wT0Jn?oc=5",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xSENHRjFHTVkwTG0zVU5vUnpHOU9paWZGd084dDRRSEJNSjRPZEV1RTMtN0Z0cUg4a3lwbDJGZ1NtWldBN00wT0Jn?oc=5",
-          "publishedAt": "2026-12-04T13:00:00Z"
+          "publishedAt": "2026-12-04T13:00:00Z",
+          "displayedAt": "2026-12-05T11:16:35Z",
+          "isNew": true
         }
       ],
       "clusterTitles": [
@@ -401,61 +403,6 @@
       },
       "sourceQuality": 55,
       "displayedAt": "2026-11-27T19:44:56Z"
-    },
-    {
-      "id": "ufo-files-mysterious-implants-removed-from-witness-cuomo",
-      "title": "UFO files: Mysterious ‘implants’ removed from witness | CUOMO",
-      "source": "NewsNation",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnVoTVk4YzBJbTVab3VxMElDYzVnZURtajNnM2ZwYW9Bcmk2Q2lqeDUxWDZQYW1FazhXRVpTeGFKb1BCT2lYMTdqZ2FUNXRfSlhPSGhvOEVzeXlQZWdmWEtGLXpvQmo1S3pUT0NYdEo5UDdRUVNtN0hoLXQxT2szVktsbWdpWUFBZUMwT3pmXzY3T1lURmNPb0JYVXlFdzgtbFYwdmxHODN1NUFkODhMV2NB0gG3AUFVX3lxTE9hZl9ENTRLaW9VcG10V1Z2MjNSbUU2Zk9ZT29aTmhkWFBRTm9ZMUJ1X3Q3UWpMaDFZSnE1MlRRWFRvWWVOc1ZsX0pVVTcyMmtYSUpLaEd3RVplc0tWbjBDZkMxc2xLNnk1S0ZDUDdCRXAzaFVZTXZYaUNDcTlsaXlyRFhSUWRHakI0V0JLUXg4bGVKLVo4WU4ySlUybElfTGw5ODQtNVVEQ09Td0w2d3hlRTJaeHVqUQ?oc=5",
-      "date": "2026-11-21",
-      "publishedAt": "2026-11-22T02:49:15Z",
-      "summary": "",
-      "mentions": 2,
-      "otherSources": [
-        {
-          "title": "UFO files: Mysterious ‘implants’ removed from UAP witness",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jbU95MHJXOEd0WUxGSG1BYUtaUXItQUZ6cm5SMmMxUlBZVGhMc3JkeEJfVjhKYXFOdk4xaWtCVzlmUTY1dGQ0MU1lT0FIcHRwZERiT1gzVlh4VG12R0c2UzBWbGNtVGFKbURHcmNNdHBZd9IBd0FVX3lxTE1ISUdSaW9fMkFOMHJ5RjZkLWlUUTJFeWlIUUV1RTBaM1dkVXpCdkRtdDhsbXBvalBIWWpyQ2d3Z3ZJdV9UdWFNUjNYN0RNczk1TVpiYjJDcFpDbUhOcXNJZWpXNnVtdUFVb3RiWW9pT3FXQzA4OUs0?oc=5",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jbU95MHJXOEd0WUxGSG1BYUtaUXItQUZ6cm5SMmMxUlBZVGhMc3JkeEJfVjhKYXFOdk4xaWtCVzlmUTY1dGQ0MU1lT0FIcHRwZERiT1gzVlh4VG12R0c2UzBWbGNtVGFKbURHcmNNdHBZd9IBd0FVX3lxTE1ISUdSaW9fMkFOMHJ5RjZkLWlUUTJFeWlIUUV1RTBaM1dkVXpCdkRtdDhsbXBvalBIWWpyQ2d3Z3ZJdV9UdWFNUjNYN0RNczk1TVpiYjJDcFpDbUhOcXNJZWpXNnVtdUFVb3RiWW9pT3FXQzA4OUs0?oc=5",
-          "source": "NewsNation",
-          "publishedAt": "2026-11-21T03:22:18Z",
-          "displayedAt": "2026-11-21T03:22:18Z"
-        }
-      ],
-      "clusterTitles": [
-        "UFO files: Mysterious ‘implants’ removed from UAP witness"
-      ],
-      "quality": 54,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Quelle",
-          "points": 9,
-          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        },
-        {
-          "label": "Mehrere Quellen",
-          "points": 5,
-          "text": "2 Quellen im aktuellen Feed."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 54,
-      "displayedAt": "2026-11-22T02:49:15Z",
-      "sourceDisplayedAt": "2026-11-22T10:26:35Z",
-      "retainedFromPreviousScan": true
     },
     {
       "id": "sighting-pentagon-ufo-files-2026-pentagon-ufo-files-reveal-a-1956-encounter-that-lasted-minutes-the-pilot-saw-something-strange-but-other-radar-systems-saw-nothing",
