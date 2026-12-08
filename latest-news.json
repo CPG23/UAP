@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:12:32Z",
+  "timestamp": "2026-12-08T13:45:12Z",
   "articles": [
     {
       "id": "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
@@ -217,10 +217,10 @@
           "provider": "original"
         },
         "de": {
-          "title": "Das Kriegsministerium veröffentlicht die siebte Veröffentlichung von Dateien zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
-          "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert bleibt und dass weitere Dateien fortlaufend veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
+          "title": "Das Verteidigungsministerium veröffentlicht die siebte Ausgabe der Akten zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
+          "summary": "Das Kriegsministerium erklärt, dass es die zweite Veröffentlichung von freigegebenen und historischen Akten zu nicht identifizierten anomalen Phänomenen im Rahmen des Presidential Unsealing and Reporting System for UAP Encounters, kurz PURSUE, veröffentlicht. In der Mitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO zu finden ist und dass weitere Akten nach und nach freigegeben werden. Sean Parnell, Assistent des Kriegsministers für Öffentlichkeitsarbeit und Hauptsprecher des Pentagons als Quelle der Aussage genannt wird.",
           "sourceHash": "4bb758d01ddb20b33b3a9e479df8b0c1850065d6",
-          "provider": "google"
+          "provider": "mymemory"
         }
       }
     },
@@ -583,17 +583,17 @@
       "sourceDisplayedAt": "2026-11-27T11:31:14Z"
     },
     {
-      "id": "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting",
-      "title": "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
-      "source": "KUTV",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjJKdHk4X295cGJ1andNLTZaQnJxLVZQenZvYkZ3aVJrWFMxVDhxNjNSZjMwNUM0VFI1QkZnaGRRNXE3LVVOY2hPakNvZVNIZWRQcHlyeHBlRjFXRld0eHI3ckxvc21GY0Z4d1BOc3FheWNPaWhKTzZxTmZKWnA1eE5YeVh1Vk1ROUxQQUZOck9OdXp4NnlKaGZlamNyWUI4Uk1mQnhoOGNQM3M?oc=5",
-      "date": "2026-11-28",
-      "publishedAt": "2026-11-20T08:00:00Z",
+      "id": "sighting-the-1952-washington-d-c-ufo-sightings-that-still-puzzle-investigators-decades-later",
+      "title": "The 1952 Washington, D.C. UFO sightings that still puzzle investigators decades later",
+      "source": "Starlust.org",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVpKR3BtaEkxc2xKd0R3UklyNjItTmNuMUtRd3hkQVlMckVNQmRUaVpvd3JQU2pwaWZHN1k4cjlVaFdZYkRfVnRqSkw1eGd0RC1LeEp5MWx1R3A5Z25CcWNMTmdOeE5Kd0ZXeWVrMTZ5MHAzSVlrRTdEZkFycGd2eXlpUWVvbWRhNzd4bDdrUUtJdTBONFc0LV9lbGd5WXdNUlBncEFGMzVJc0RZdmZXZUVKU1hUanAyYjY4cU56dw?oc=5",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T18:53:10Z",
       "summary": "",
       "mentions": 1,
       "otherSources": [],
       "clusterTitles": [],
-      "quality": 54,
+      "quality": 45,
       "qualityBreakdown": [
         {
           "label": "Basis",
@@ -603,17 +603,12 @@
         {
           "label": "Begriffe",
           "points": 3,
-          "text": "RADAR als relevante Themenbegriffe erkannt."
+          "text": "SIGHTINGS als relevante Themenbegriffe erkannt."
         },
         {
           "label": "Titel",
           "points": 2,
           "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Quelle",
-          "points": 9,
-          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
         },
         {
           "label": "Starker Titel",
@@ -623,15 +618,15 @@
       ],
       "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
       "matchedTerms": [
-        "declassified",
-        "files"
+        "SIGHTINGS"
       ],
       "summaryStatus": {
         "articleContentSummary": "missing"
       },
-      "sourceQuality": 54,
-      "displayedAt": "2026-11-30T12:31:28Z",
-      "sourceDisplayedAt": "2026-11-30T12:31:28Z"
+      "sourceQuality": 45,
+      "displayedAt": "2026-12-08T13:45:12Z",
+      "sourceDisplayedAt": "2026-12-08T13:45:12Z",
+      "sourceIsNew": true
     },
     {
       "id": "burlison-says-he-reviewed-4-hours-of-uap-testimony",
@@ -664,8 +659,7 @@
       },
       "sourceQuality": 40,
       "displayedAt": "2026-12-06T18:58:45Z",
-      "sourceDisplayedAt": "2026-12-06T18:58:45Z",
-      "sourceIsNew": true
+      "sourceDisplayedAt": "2026-12-06T18:58:45Z"
     },
     {
       "id": "apollo-16-astronaut-calls-ufos-demonic",
@@ -705,16 +699,24 @@
     "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future."
   },
   "notificationBatch": {
-    "timestamp": "2026-12-08T00:12:32Z",
-    "ids": [],
-    "articles": []
+    "timestamp": "2026-12-08T13:45:12Z",
+    "ids": [
+      "sighting-the-1952-washington-d-c-ufo-sightings-that-still-puzzle-investigators-decades-later"
+    ],
+    "articles": [
+      {
+        "id": "sighting-the-1952-washington-d-c-ufo-sightings-that-still-puzzle-investigators-decades-later",
+        "title": "The 1952 Washington, D.C. UFO sightings that still puzzle investigators decades later",
+        "source": "Starlust.org"
+      }
+    ]
   },
   "scanMeta": {
     "broadArticles": 407,
-    "broadTopics": 184,
-    "notificationArticles": 0,
-    "notificationTopics": 0,
-    "newNotificationTopics": 0,
+    "broadTopics": 182,
+    "notificationArticles": 1,
+    "notificationTopics": 1,
+    "newNotificationTopics": 1,
     "appTopics": 10,
     "retentionDays": 14,
     "summaryPolicy": "Only article-content summaries are app-eligible; metadata/headline fallback text is rejected later by summary_quality_gate.py.",
@@ -777,9 +779,9 @@
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
-          "id": "sighting-skinwalker-ranch-owner-calls-new-ufo-release-landmark-recounts-his-own-sighting",
-          "title": "Skinwalker Ranch owner calls new UFO release 'landmark,' recounts his own sighting",
-          "source": "KUTV",
+          "id": "sighting-the-1952-washington-d-c-ufo-sightings-that-still-puzzle-investigators-decades-later",
+          "title": "The 1952 Washington, D.C. UFO sightings that still puzzle investigators decades later",
+          "source": "Starlust.org",
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
@@ -854,7 +856,7 @@
     },
     "retainedAppArticles": {
       "policy": "visible_app_articles_retained_for_14_days_after_final_cluster_cleanup_v4_merge_same_story_retained_duplicates",
-      "archiveCandidates": 12,
+      "archiveCandidates": 10,
       "currentBeforeRestore": 10,
       "restoredArticles": 0,
       "blockedUnreachableTitles": 0,
@@ -872,7 +874,7 @@
     "sourceNewBadge": {
       "policy": "source_displayedAt_24h_window",
       "updatedTopics": 10,
-      "newSources": 0
+      "newSources": 1
     },
     "newMarkerNormalization": {
       "policy": "new_only_for_notification_topics_or_sources_new_vs_previous_feed",
@@ -882,11 +884,11 @@
     },
     "finalNewEvents": {
       "policy": "new_marker_for_stable_topics_or_sources_not_seen_before_v2_ignore_rss_date_resurface",
-      "notifications": 0,
-      "freshSources": 0,
+      "notifications": 1,
+      "freshSources": 1,
       "correctedOldSourceMarkers": 0,
       "resurfacedSeenItemsSuppressed": 0,
-      "seededSeenFromPreviousFeed": 42
+      "seededSeenFromPreviousFeed": 38
     }
   },
   "translations": {
@@ -898,10 +900,10 @@
         "provider": "original"
       },
       "de": {
-        "title": "Das Kriegsministerium veröffentlicht die siebte Veröffentlichung von Dateien zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
-        "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert bleibt und dass weitere Dateien fortlaufend veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
+        "title": "Das Verteidigungsministerium veröffentlicht die siebte Ausgabe der Akten zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
+        "summary": "Das Kriegsministerium erklärt, dass es die zweite Veröffentlichung von freigegebenen und historischen Akten zu nicht identifizierten anomalen Phänomenen im Rahmen des Presidential Unsealing and Reporting System for UAP Encounters, kurz PURSUE, veröffentlicht. In der Mitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO zu finden ist und dass weitere Akten nach und nach freigegeben werden. Sean Parnell, Assistent des Kriegsministers für Öffentlichkeitsarbeit und Hauptsprecher des Pentagons als Quelle der Aussage genannt wird.",
         "sourceHash": "4bb758d01ddb20b33b3a9e479df8b0c1850065d6",
-        "provider": "google"
+        "provider": "mymemory"
       }
     }
   },
