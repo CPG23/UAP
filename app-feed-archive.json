@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T15:38:47Z",
+  "timestamp": "2026-12-10T01:12:02Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -407,7 +407,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 56,
-      "displayedAt": "2026-11-27T11:31:14Z"
+      "displayedAt": "2026-11-27T11:31:14Z",
+      "sourceDisplayedAt": "2026-11-27T11:31:14Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "john-podesta-will-speak-at-a-ufo-disclosure-symposium-in-washington",
@@ -461,7 +463,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 56,
-      "displayedAt": "2026-12-08T22:09:32Z"
+      "displayedAt": "2026-12-08T22:09:32Z",
+      "sourceDisplayedAt": "2026-12-08T22:09:32Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "pentagon-planned-deep-nevada-bunker-for-exotic-material-or-tissue-related-to-ufos-new-docs",
@@ -515,7 +519,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 55,
-      "displayedAt": "2026-11-27T11:31:14Z"
+      "displayedAt": "2026-11-27T11:31:14Z",
+      "sourceDisplayedAt": "2026-11-27T11:31:14Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "sighting-the-1952-washington-d-c-ufo-sightings-that-still-puzzle-investigators-decades-later",
