@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T18:46:57Z",
+  "timestamp": "2026-12-12T03:52:25Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -245,7 +245,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 64,
-      "displayedAt": "2026-11-29T18:57:36Z"
+      "displayedAt": "2026-11-29T18:57:36Z",
+      "sourceDisplayedAt": "2026-11-29T18:57:36Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "wellness-supplementation-uap-disclosure",
@@ -397,7 +399,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 45,
-      "displayedAt": "2026-12-08T13:45:12Z"
+      "displayedAt": "2026-12-08T13:45:12Z",
+      "sourceDisplayedAt": "2026-12-08T13:45:12Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "burlison-says-he-reviewed-4-hours-of-uap-testimony",
