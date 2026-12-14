@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T02:16:36Z",
+  "timestamp": "2026-12-14T18:05:41Z",
   "articles": [
     {
       "id": "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
@@ -607,16 +607,16 @@
     "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future."
   },
   "notificationBatch": {
-    "timestamp": "2026-12-14T02:16:36Z",
+    "timestamp": "2026-12-14T18:05:41Z",
     "ids": [],
     "articles": []
   },
   "scanMeta": {
-    "broadArticles": 406,
-    "broadTopics": 192,
-    "notificationArticles": 0,
-    "notificationTopics": 0,
-    "newNotificationTopics": 0,
+    "broadArticles": 409,
+    "broadTopics": 193,
+    "notificationArticles": 1,
+    "notificationTopics": 1,
+    "newNotificationTopics": 1,
     "appTopics": 8,
     "retentionDays": 14,
     "summaryPolicy": "Only article-content summaries are app-eligible; metadata/headline fallback text is rejected later by summary_quality_gate.py.",
@@ -690,13 +690,13 @@
       "policy": "prune_unrelated_sources_merge_same_story_recalculate_quality_v12_lake_huron_la_sighting_signatures",
       "inputArticles": 11,
       "outputArticles": 11,
-      "preservedSourceSummaries": 1
+      "preservedSourceSummaries": 0
     },
     "finalAppFeedContract": {
       "policy": "display_ready_feed_v4_keep_war_release_source_summary",
       "inputArticles": 11,
       "outputArticles": 11,
-      "missingSummaries": 10,
+      "missingSummaries": 11,
       "sort": "quality_desc_then_publishedAt_desc",
       "summary": "article_content_summary_preferred_missing_summary_placeholder_allowed",
       "newBadge": "displayedAt_24h_window",
@@ -715,7 +715,7 @@
     "relatedSourceBackfill": {
       "policy": "same_story_google_news_and_official_source_backfill_v2_strict_existing_sources",
       "updatedTopics": 5,
-      "addedSources": 57,
+      "addedSources": 56,
       "maxSourcesPerArticle": 18
     },
     "fileReleaseConsolidation": {
@@ -744,7 +744,7 @@
     },
     "retainedAppArticles": {
       "policy": "visible_app_articles_retained_for_14_days_after_final_cluster_cleanup_v4_merge_same_story_retained_duplicates",
-      "archiveCandidates": 9,
+      "archiveCandidates": 8,
       "currentBeforeRestore": 7,
       "restoredArticles": 1,
       "blockedUnreachableTitles": 0,
@@ -768,8 +768,8 @@
     },
     "newMarkerNormalization": {
       "policy": "new_only_for_notification_topics_or_sources_new_vs_previous_feed",
-      "correctedExistingTopics": 8,
-      "newTopics": 0,
+      "correctedExistingTopics": 7,
+      "newTopics": 1,
       "topicsWithNewSources": 0
     },
     "finalNewEvents": {
@@ -778,7 +778,7 @@
       "freshSources": 0,
       "correctedOldSourceMarkers": 0,
       "resurfacedSeenItemsSuppressed": 0,
-      "seededSeenFromPreviousFeed": 36
+      "seededSeenFromPreviousFeed": 34
     }
   },
   "translations": {
