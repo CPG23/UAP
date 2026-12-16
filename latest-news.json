@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T13:47:52Z",
+  "timestamp": "2026-12-16T20:06:27Z",
   "articles": [
     {
       "id": "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
@@ -641,6 +641,52 @@
       "sourceDisplayedAt": "2026-12-09T15:38:47Z"
     },
     {
+      "id": "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
+      "title": "Alien Body Recovered From Crashed UFO? 2006 Email From Bush Library Disclosed In Latest UAP Files",
+      "source": "Mashable India",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWxoTlRBa3ZJbE5iMS1saHZETUc1dXRfT3plTFRuNGhCRU9ERWRUdExUNXJBWmlISVRkZVNCc1o3NXYtNDdNZU80YlZPYy1ONnZPX0poN1k5RGR6bkgxLTV6UnVFajdxby05Qm1vcmIwSzg0SVNBQWxJdXpJUmgzTW04NGdpbHRDWFlhRExLT1loN3B5dW5xS2ZBRWRWQjAtd2xzUks4WEx0bUlBWG5kZ0RMYy1fUnNsRmhUc0o2bzFTNGVvMzQ3Zkt5OC0zZExJ?oc=5",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T08:27:29Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 45,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "ALIEN als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "ALIEN"
+      ],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 45,
+      "displayedAt": "2026-12-16T20:06:27Z",
+      "sourceDisplayedAt": "2026-12-16T20:06:27Z",
+      "sourceIsNew": true
+    },
+    {
       "id": "sighting-the-1952-washington-d-c-ufo-sightings-that-still-puzzle-investigators-decades-later",
       "title": "The 1952 Washington, D.C. UFO sightings that still puzzle investigators decades later",
       "source": "Starlust.org",
@@ -687,6 +733,40 @@
       "retainedFromPreviousScan": true
     },
     {
+      "id": "burlison-seeks-records-from-13-organizations-in-ufo-investigation",
+      "title": "Burlison Seeks Records From 13 Organizations in UFO Investigation",
+      "source": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0dC1ZbnNmRjlCWnRfS2k2T2w4T3BGbkJOLTZrendQVEVCaTBoRFhfUG16QWRFVTRJbnpB?oc=5",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:40:19Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 40,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 40,
+      "displayedAt": "2026-12-16T20:06:27Z",
+      "sourceDisplayedAt": "2026-12-16T20:06:27Z",
+      "sourceIsNew": true
+    },
+    {
       "id": "burlison-says-he-reviewed-4-hours-of-uap-testimony",
       "title": "Burlison Says He Reviewed 4 Hours of UAP Testimony",
       "source": "Curiosmos",
@@ -724,30 +804,36 @@
     "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future."
   },
   "notificationBatch": {
-    "timestamp": "2026-12-16T13:47:52Z",
+    "timestamp": "2026-12-16T20:06:27Z",
     "ids": [
-      "pentagon-uap-files-part-9-1952-flying-saucer-wave-and-more"
+      "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
+      "burlison-seeks-records-from-13-organizations-in-ufo-investigation"
     ],
     "articles": [
       {
-        "id": "pentagon-uap-files-part-9-1952-flying-saucer-wave-and-more",
-        "title": "Pentagon UAP files part 9: 1952 flying saucer wave and more",
-        "source": "EarthSky"
+        "id": "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
+        "title": "Alien Body Recovered From Crashed UFO? 2006 Email From Bush Library Disclosed In Latest UAP Files",
+        "source": "Mashable India"
+      },
+      {
+        "id": "burlison-seeks-records-from-13-organizations-in-ufo-investigation",
+        "title": "Burlison Seeks Records From 13 Organizations in UFO Investigation",
+        "source": "Howl.Link"
       }
     ]
   },
   "scanMeta": {
-    "broadArticles": 419,
-    "broadTopics": 190,
+    "broadArticles": 323,
+    "broadTopics": 157,
     "notificationArticles": 2,
     "notificationTopics": 2,
     "newNotificationTopics": 1,
-    "appTopics": 9,
+    "appTopics": 11,
     "retentionDays": 14,
     "summaryPolicy": "Only article-content summaries are app-eligible; metadata/headline fallback text is rejected later by summary_quality_gate.py.",
     "filters": "UAP relevance plus entertainment/gaming/fiction exclusion",
     "quality": "Exact point breakdown per article: UAP relevance, official institutions, source trust, independent source count, topic clustering",
-    "splitUnrelatedGroupedSources": 6,
+    "splitUnrelatedGroupedSources": 7,
     "splitGroupedSourcesPolicy": "specific_story_signature_or_title_description_summary_similarity_before_enrichment_v7",
     "regroupedTopics": 4,
     "topicRegrouping": "title_summary_story_signature_v8_distinctive_moon_uap",
@@ -757,15 +843,15 @@
     "qualityBalance": "source_strength_event_type_v1",
     "summaryRepair": {
       "policy": "repair_after_cluster_normalization_v7_reuse_same_story_summary",
-      "attempts": 8,
+      "attempts": 10,
       "repaired": 0,
       "fallbackRepaired": 0,
-      "missing": 8
+      "missing": 10
     },
     "summaryQualityGate": {
       "policy": "reject_extraction_noise_and_cross_article_summary_mismatches_v4",
-      "kept": 9,
-      "missing": 8,
+      "kept": 11,
+      "missing": 10,
       "missingItems": [
         {
           "id": "who-is-david-grusch-the-ufo-whistleblower-who-took-his-claims-to-congress",
@@ -804,9 +890,21 @@
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
+          "id": "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
+          "title": "Alien Body Recovered From Crashed UFO? 2006 Email From Bush Library Disclosed In Latest UAP Files",
+          "source": "Mashable India",
+          "reason": "missing_or_mismatched_article_content_summary"
+        },
+        {
           "id": "sighting-the-1952-washington-d-c-ufo-sightings-that-still-puzzle-investigators-decades-later",
           "title": "The 1952 Washington, D.C. UFO sightings that still puzzle investigators decades later",
           "source": "Starlust.org",
+          "reason": "missing_or_mismatched_article_content_summary"
+        },
+        {
+          "id": "burlison-seeks-records-from-13-organizations-in-ufo-investigation",
+          "title": "Burlison Seeks Records From 13 Organizations in UFO Investigation",
+          "source": "Howl.Link",
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
@@ -819,15 +917,15 @@
     },
     "finalFeedIntegrity": {
       "policy": "prune_unrelated_sources_merge_same_story_recalculate_quality_v12_lake_huron_la_sighting_signatures",
-      "inputArticles": 13,
-      "outputArticles": 12,
+      "inputArticles": 15,
+      "outputArticles": 14,
       "preservedSourceSummaries": 1
     },
     "finalAppFeedContract": {
       "policy": "display_ready_feed_v4_keep_war_release_source_summary",
-      "inputArticles": 12,
-      "outputArticles": 12,
-      "missingSummaries": 11,
+      "inputArticles": 14,
+      "outputArticles": 14,
+      "missingSummaries": 13,
       "sort": "quality_desc_then_publishedAt_desc",
       "summary": "article_content_summary_preferred_missing_summary_placeholder_allowed",
       "newBadge": "displayedAt_24h_window",
@@ -839,14 +937,14 @@
     },
     "finalVisibleSummarySync": {
       "policy": "validated_summaries_then_source_count_quality_date_sort_v3",
-      "updatedArticles": 8,
-      "clearedTranslations": 8,
+      "updatedArticles": 10,
+      "clearedTranslations": 10,
       "reorderedBySourceCount": true
     },
     "relatedSourceBackfill": {
       "policy": "same_story_google_news_and_official_source_backfill_v2_strict_existing_sources",
       "updatedTopics": 7,
-      "addedSources": 74,
+      "addedSources": 73,
       "maxSourcesPerArticle": 18
     },
     "fileReleaseConsolidation": {
@@ -861,22 +959,22 @@
     },
     "finalClusterGuard": {
       "policy": "title_summary_cluster_guard_v3_linear_source_scoring",
-      "inputArticles": 8,
-      "outputArticles": 8,
+      "inputArticles": 10,
+      "outputArticles": 10,
       "mergedTopics": 0,
       "prunedSources": 0,
       "clearedSummaries": 0
     },
     "unreachableArticleFilter": {
       "policy": "remove_unavailable_source_pages_before_retention_v1",
-      "inputArticles": 8,
+      "inputArticles": 10,
       "removedArticles": 0,
       "removedTitles": []
     },
     "retainedAppArticles": {
       "policy": "visible_app_articles_retained_for_14_days_after_final_cluster_cleanup_v4_merge_same_story_retained_duplicates",
-      "archiveCandidates": 8,
-      "currentBeforeRestore": 8,
+      "archiveCandidates": 9,
+      "currentBeforeRestore": 10,
       "restoredArticles": 1,
       "blockedUnreachableTitles": 0,
       "mergedDuplicateVisibleArticles": 0,
@@ -890,26 +988,26 @@
       "relocatedAlienGovImmigrationSources": 0,
       "removedUnrelatedAlienGovClusterSources": 0,
       "restoredDepartmentFileReleaseSources": 0,
-      "articlesRefreshed": 9
+      "articlesRefreshed": 11
     },
     "sourceNewBadge": {
       "policy": "source_displayedAt_24h_window",
-      "updatedTopics": 9,
-      "newSources": 2
+      "updatedTopics": 11,
+      "newSources": 3
     },
     "newMarkerNormalization": {
       "policy": "new_only_for_notification_topics_or_sources_new_vs_previous_feed",
-      "correctedExistingTopics": 9,
+      "correctedExistingTopics": 11,
       "newTopics": 0,
       "topicsWithNewSources": 0
     },
     "finalNewEvents": {
       "policy": "new_marker_for_stable_topics_or_sources_not_seen_before_v2_ignore_rss_date_resurface",
-      "notifications": 1,
+      "notifications": 2,
       "freshSources": 2,
       "correctedOldSourceMarkers": 0,
       "resurfacedSeenItemsSuppressed": 0,
-      "seededSeenFromPreviousFeed": 35
+      "seededSeenFromPreviousFeed": 38
     }
   },
   "translations": {

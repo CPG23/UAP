@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T13:47:52Z",
+  "timestamp": "2026-12-16T20:06:27Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -207,7 +207,9 @@
           "source": "EarthSky",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
-          "publishedAt": "2026-11-22T08:00:00Z"
+          "publishedAt": "2026-11-22T08:00:00Z",
+          "displayedAt": "2026-12-16T13:47:52Z",
+          "isNew": true
         }
       ],
       "clusterTitles": [
@@ -380,6 +382,50 @@
       "displayedAt": "2026-12-09T15:38:47Z"
     },
     {
+      "id": "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
+      "title": "Alien Body Recovered From Crashed UFO? 2006 Email From Bush Library Disclosed In Latest UAP Files",
+      "source": "Mashable India",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWxoTlRBa3ZJbE5iMS1saHZETUc1dXRfT3plTFRuNGhCRU9ERWRUdExUNXJBWmlISVRkZVNCc1o3NXYtNDdNZU80YlZPYy1ONnZPX0poN1k5RGR6bkgxLTV6UnVFajdxby05Qm1vcmIwSzg0SVNBQWxJdXpJUmgzTW04NGdpbHRDWFlhRExLT1loN3B5dW5xS2ZBRWRWQjAtd2xzUks4WEx0bUlBWG5kZ0RMYy1fUnNsRmhUc0o2bzFTNGVvMzQ3Zkt5OC0zZExJ?oc=5",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T08:27:29Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 45,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "ALIEN als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "ALIEN"
+      ],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 45,
+      "displayedAt": "2026-12-16T20:06:27Z"
+    },
+    {
       "id": "sighting-the-1952-washington-d-c-ufo-sightings-that-still-puzzle-investigators-decades-later",
       "title": "The 1952 Washington, D.C. UFO sightings that still puzzle investigators decades later",
       "source": "Starlust.org",
@@ -424,6 +470,38 @@
       "displayedAt": "2026-12-08T13:45:12Z",
       "sourceDisplayedAt": "2026-12-08T13:45:12Z",
       "retainedFromPreviousScan": true
+    },
+    {
+      "id": "burlison-seeks-records-from-13-organizations-in-ufo-investigation",
+      "title": "Burlison Seeks Records From 13 Organizations in UFO Investigation",
+      "source": "Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0dC1ZbnNmRjlCWnRfS2k2T2w4T3BGbkJOLTZrendQVEVCaTBoRFhfUG16QWRFVTRJbnpB?oc=5",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:40:19Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 40,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 40,
+      "displayedAt": "2026-12-16T20:06:27Z"
     },
     {
       "id": "burlison-says-he-reviewed-4-hours-of-uap-testimony",
