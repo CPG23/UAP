@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T08:59:29Z",
+  "timestamp": "2026-12-17T17:00:37Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -134,6 +134,85 @@
       "displayedAt": "2026-12-05T19:00:26Z"
     },
     {
+      "id": "pentagon-uap-files-part-9-1952-flying-saucer-wave-and-more",
+      "title": "Pentagon UAP files part 9: 1952 flying saucer wave and more",
+      "source": "EarthSky",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejJVWlMtclpsVTJTNVRhQXlrNFpiU3U2WlFpQVQ5YTBVNFd0TElzWnZrUVhfU2tMMktTeXlPNGczNzNaM2pxTGJGRFNsR3NFNlM3WEhjSVFFZU1Vd2tEbTE1bVhGUGpzVXpmOGtJOU9HVmFiMzZTSXV0eUtuRkhtTWNSS3Y?oc=5",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T12:41:21Z",
+      "summary": "",
+      "mentions": 3,
+      "otherSources": [
+        {
+          "title": "Pentagon UAP files part 8: Radar track analysis and more",
+          "source": "EarthSky",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
+          "publishedAt": "2026-11-22T08:00:00Z",
+          "displayedAt": "2026-12-16T13:47:52Z",
+          "isNew": true
+        },
+        {
+          "title": "Pentagon UAP files part 7: Silent black triangles",
+          "source": "EarthSky",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56UTZJeUJSM1RLQklheXNvWWlyY050ZnJZV2gzQ3QxaENudkpORDdWc3g5a1NzcllxVjE1NDAtbVl4R0paamlCZFFUZFFfREZodHhwWnFkWkQwZHFQQy10LVNtdlMwUnpLVDRBRmw3b2tFc1U?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56UTZJeUJSM1RLQklheXNvWWlyY050ZnJZV2gzQ3QxaENudkpORDdWc3g5a1NzcllxVjE1NDAtbVl4R0paamlCZFFUZFFfREZodHhwWnFkWkQwZHFQQy10LVNtdlMwUnpLVDRBRmw3b2tFc1U?oc=5",
+          "publishedAt": "2026-10-25T07:00:00Z"
+        }
+      ],
+      "clusterTitles": [
+        "Pentagon UAP files part 8: Radar track analysis and more",
+        "Pentagon UAP files part 7: Silent black triangles"
+      ],
+      "quality": 65,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "PENTAGON als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Offiziell",
+          "points": 4,
+          "text": "PENTAGON als offizieller Kontext erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        },
+        {
+          "label": "Behörde im Titel",
+          "points": 6,
+          "text": "Eine wichtige offizielle Stelle steht direkt im Titel."
+        },
+        {
+          "label": "Mehrere Quellen",
+          "points": 10,
+          "text": "3 Quellen im aktuellen Feed."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "PENTAGON"
+      ],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 65,
+      "displayedAt": "2026-12-16T13:47:52Z"
+    },
+    {
       "id": "uap-materials-that-challenge-biology-congress-wants-answers",
       "title": "UAP materials that challenge biology? Congress wants answers",
       "source": "NewsNation",
@@ -193,141 +272,6 @@
       "displayedAt": "2026-12-03T13:01:28Z"
     },
     {
-      "id": "pentagon-uap-files-part-9-1952-flying-saucer-wave-and-more",
-      "title": "Pentagon UAP files part 9: 1952 flying saucer wave and more",
-      "source": "EarthSky",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejJVWlMtclpsVTJTNVRhQXlrNFpiU3U2WlFpQVQ5YTBVNFd0TElzWnZrUVhfU2tMMktTeXlPNGczNzNaM2pxTGJGRFNsR3NFNlM3WEhjSVFFZU1Vd2tEbTE1bVhGUGpzVXpmOGtJOU9HVmFiMzZTSXV0eUtuRkhtTWNSS3Y?oc=5",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T12:41:21Z",
-      "summary": "",
-      "mentions": 2,
-      "otherSources": [
-        {
-          "title": "Pentagon UAP files part 8: Radar track analysis and more",
-          "source": "EarthSky",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
-          "publishedAt": "2026-11-22T08:00:00Z",
-          "displayedAt": "2026-12-16T13:47:52Z",
-          "isNew": true
-        }
-      ],
-      "clusterTitles": [
-        "Pentagon UAP files part 8: Radar track analysis and more"
-      ],
-      "quality": 60,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 3,
-          "text": "PENTAGON als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Offiziell",
-          "points": 4,
-          "text": "PENTAGON als offizieller Kontext erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 2,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        },
-        {
-          "label": "Behörde im Titel",
-          "points": 6,
-          "text": "Eine wichtige offizielle Stelle steht direkt im Titel."
-        },
-        {
-          "label": "Mehrere Quellen",
-          "points": 5,
-          "text": "2 Quellen im aktuellen Feed."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "PENTAGON"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 60,
-      "displayedAt": "2026-12-16T13:47:52Z"
-    },
-    {
-      "id": "newly-released-2006-ufo-email-to-white-house-official-contains-jaw-dropping-alien-body-claim",
-      "title": "Newly released 2006 UFO email to White House official contains jaw-dropping ‘alien body’ claim",
-      "source": "New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFJBUUlWLXkzWXRubUdvdHVVQXY5WHlyOUo5Q195dm5FaWpFemllRUVCZlVrc1B2Z0FrT1lDc0pnVHJMR0lXY0E4TmJvRmJYYWFOVzFOOWpSdWRSTnl3V0ozOGZkYTJQRUJral9HSHJUREFPQlhNbjZFWGxJTUR0algxVVJRMXNvTVM1eTNsZWh0SWlBZmlMM3dnbHF1anFBRmhySGZjbkk2YTAtYkVPZ19PSU82Sjk2?oc=5",
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-12T17:28:16Z",
-      "summary": "",
-      "mentions": 2,
-      "otherSources": [
-        {
-          "title": "US UFO Archives: 2006 Email Claims Government Recovered 'Alien Body'",
-          "source": "Unboxholics",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
-          "publishedAt": "2026-12-15T20:19:00Z"
-        }
-      ],
-      "clusterTitles": [
-        "US UFO Archives: 2006 Email Claims Government Recovered 'Alien Body'"
-      ],
-      "quality": 59,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 3,
-          "text": "ALIEN als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 2,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Quelle",
-          "points": 9,
-          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        },
-        {
-          "label": "Mehrere Quellen",
-          "points": 5,
-          "text": "2 Quellen im aktuellen Feed."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "ALIEN"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 59,
-      "displayedAt": "2026-12-15T22:18:13Z"
-    },
-    {
       "id": "wellness-supplementation-uap-disclosure",
       "title": "Wellness & Supplementation / UAP Disclosure",
       "source": "Coast to Coast AM",
@@ -382,17 +326,28 @@
       "displayedAt": "2026-12-09T15:38:47Z"
     },
     {
-      "id": "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
-      "title": "Alien Body Recovered From Crashed UFO? 2006 Email From Bush Library Disclosed In Latest UAP Files",
-      "source": "Mashable India",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWxoTlRBa3ZJbE5iMS1saHZETUc1dXRfT3plTFRuNGhCRU9ERWRUdExUNXJBWmlISVRkZVNCc1o3NXYtNDdNZU80YlZPYy1ONnZPX0poN1k5RGR6bkgxLTV6UnVFajdxby05Qm1vcmIwSzg0SVNBQWxJdXpJUmgzTW04NGdpbHRDWFlhRExLT1loN3B5dW5xS2ZBRWRWQjAtd2xzUks4WEx0bUlBWG5kZ0RMYy1fUnNsRmhUc0o2bzFTNGVvMzQ3Zkt5OC0zZExJ?oc=5",
-      "date": "2026-12-16",
-      "publishedAt": "2026-12-16T08:27:29Z",
+      "id": "newly-released-2006-ufo-email-to-white-house-official-contains-jaw-dropping-alien-body-claim",
+      "title": "Newly released 2006 UFO email to White House official contains jaw-dropping ‘alien body’ claim",
+      "source": "New York Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFJBUUlWLXkzWXRubUdvdHVVQXY5WHlyOUo5Q195dm5FaWpFemllRUVCZlVrc1B2Z0FrT1lDc0pnVHJMR0lXY0E4TmJvRmJYYWFOVzFOOWpSdWRSTnl3V0ozOGZkYTJQRUJral9HSHJUREFPQlhNbjZFWGxJTUR0algxVVJRMXNvTVM1eTNsZWh0SWlBZmlMM3dnbHF1anFBRmhySGZjbkk2YTAtYkVPZ19PSU82Sjk2?oc=5",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T17:28:16Z",
       "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 45,
+      "mentions": 2,
+      "otherSources": [
+        {
+          "title": "US UFO Archives: 2006 Email Claims Government Recovered 'Alien Body'",
+          "source": "Unboxholics",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
+          "publishedAt": "2026-12-15T20:19:00Z",
+          "displayedAt": "2026-12-15T20:19:00Z"
+        }
+      ],
+      "clusterTitles": [
+        "US UFO Archives: 2006 Email Claims Government Recovered 'Alien Body'"
+      ],
+      "quality": 54,
       "qualityBreakdown": [
         {
           "label": "Basis",
@@ -410,6 +365,11 @@
           "text": "Relevante Begriffe stehen direkt im Titel."
         },
         {
+          "label": "Quelle",
+          "points": 9,
+          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
+        },
+        {
           "label": "Starker Titel",
           "points": 13,
           "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
@@ -422,7 +382,57 @@
       "summaryStatus": {
         "articleContentSummary": "missing"
       },
-      "sourceQuality": 45,
+      "sourceQuality": 54,
+      "displayedAt": "2026-12-15T22:18:13Z"
+    },
+    {
+      "id": "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
+      "title": "Alien Body Recovered From Crashed UFO? 2006 Email From Bush Library Disclosed In Latest UAP Files",
+      "source": "Mashable India",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWxoTlRBa3ZJbE5iMS1saHZETUc1dXRfT3plTFRuNGhCRU9ERWRUdExUNXJBWmlISVRkZVNCc1o3NXYtNDdNZU80YlZPYy1ONnZPX0poN1k5RGR6bkgxLTV6UnVFajdxby05Qm1vcmIwSzg0SVNBQWxJdXpJUmgzTW04NGdpbHRDWFlhRExLT1loN3B5dW5xS2ZBRWRWQjAtd2xzUks4WEx0bUlBWG5kZ0RMYy1fUnNsRmhUc0o2bzFTNGVvMzQ3Zkt5OC0zZExJ?oc=5",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T17:28:16Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 54,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "ALIEN als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Quelle",
+          "points": 9,
+          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "alien",
+        "files"
+      ],
+      "sourceQuality": 54,
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
       "displayedAt": "2026-12-16T20:06:27Z"
     },
     {
