@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T20:06:27Z",
+  "timestamp": "2026-12-17T08:59:29Z",
   "articles": [
     {
       "id": "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
@@ -9,7 +9,7 @@
       "date": "2026-12-11",
       "publishedAt": "2026-10-23T07:00:00Z",
       "summary": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future.",
-      "mentions": 21,
+      "mentions": 20,
       "otherSources": [
         {
           "title": "Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
@@ -50,15 +50,6 @@
           "url": "https://www.war.gov/News/Releases/Release/Article/4499305/department-of-war-publishes-second-release-of-unidentified-anomalous-phenomena/",
           "publishedAt": "2026-05-22T00:00:00Z",
           "displayedAt": "2026-05-22T00:00:00Z"
-        },
-        {
-          "title": "The Pentagon has released another batch of UFO files",
-          "source": "HESPRESS English - Morocco News",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbENQZk5JMzBWbjlyTzA0Nk9scVpNeUlOR283eW5JdnJ5VjlJaHU1OEJtckIwNGJKVjQtWEVuSG9qRGpwRFlHbnNWV1pFSnNEc01DNHk5LUFlYzFoVHhDMmhfSi1BbnhMNnB0WmczV3ZxWko5QUluLUJxclRRWVhrRjRjQWY0Q1RfZXU3SXlnc2NUQQ?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbENQZk5JMzBWbjlyTzA0Nk9scVpNeUlOR283eW5JdnJ5VjlJaHU1OEJtckIwNGJKVjQtWEVuSG9qRGpwRFlHbnNWV1pFSnNEc01DNHk5LUFlYzFoVHhDMmhfSi1BbnhMNnB0WmczV3ZxWko5QUluLUJxclRRWVhrRjRjQWY0Q1RfZXU3SXlnc2NUQQ?oc=5",
-          "publishedAt": "2026-12-13T18:46:19Z",
-          "displayedAt": "2026-12-15T22:18:13Z",
-          "isNew": true
         },
         {
           "title": "Pentagon releases new batch of UFO files, including unexplained sighting reported this year",
@@ -179,11 +170,11 @@
         "Department of War Publishes Second Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
         "US releases second batch of government declassified UFO files",
         "Department of War Publishes Second Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
-        "The Pentagon has released another batch of UFO files",
         "Pentagon releases new batch of UFO files, including unexplained sighting reported this year",
         "Pentagon releases eighth batch of declassified UFO files including a 1952 CIA flying saucer evaluation report",
         "Pentagon releases eighth batch of declassified UFO files including a 1952 CIA flying saucer evaluation report",
-        "Three More Military UFO Videos Declassified by Trump Admin"
+        "Three More Military UFO Videos Declassified by Trump Admin",
+        "Pentagon releases sixth batch of declassified UFO files including video of swarm of objects over Utah in 1952"
       ],
       "quality": 100,
       "qualityBreakdown": [
@@ -219,8 +210,8 @@
         },
         {
           "label": "Mehrere Quellen",
-          "points": 100,
-          "text": "21 Quellen im aktuellen Feed."
+          "points": 95,
+          "text": "20 Quellen im aktuellen Feed."
         }
       ],
       "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
@@ -240,7 +231,7 @@
         },
         "de": {
           "title": "Das Kriegsministerium veröffentlicht die siebte Veröffentlichung von Dateien zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
-          "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert bleibt und dass weitere Dateien fortlaufend veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
+          "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert ist und dass nach und nach weitere Dateien veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
           "sourceHash": "4bb758d01ddb20b33b3a9e479df8b0c1850065d6",
           "provider": "google"
         }
@@ -412,8 +403,7 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
           "publishedAt": "2026-12-15T20:19:00Z",
-          "displayedAt": "2026-12-15T22:18:13Z",
-          "isNew": true
+          "displayedAt": "2026-12-15T20:19:00Z"
         }
       ],
       "clusterTitles": [
@@ -461,8 +451,7 @@
       },
       "sourceQuality": 59,
       "displayedAt": "2026-12-15T22:18:13Z",
-      "sourceDisplayedAt": "2026-12-15T22:18:13Z",
-      "sourceIsNew": true
+      "sourceDisplayedAt": "2026-12-15T22:18:13Z"
     },
     {
       "id": "dod-buys-casepoint-software-products-to-enhance-uap-disclosure",
@@ -733,6 +722,40 @@
       "retainedFromPreviousScan": true
     },
     {
+      "id": "ufos-undisclosed-a-vice-news-investigation-to-tackle-debate-over-unidentified-aerial-phenomena-in-6-part-series-exclusive",
+      "title": "‘UFOs Undisclosed: A Vice News Investigation’ to Tackle Debate Over Unidentified Aerial Phenomena in 6-Part Series (EXCLUSIVE)",
+      "source": "Variety",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUV0YzNKZFNJc2I2QzBPd1VTTHQ5Ry1wOUd5YzRWYVpzN2RxYmNXN0xsMjI3Z2JvOHhOcGR1dE1VNHNzNWU5dmpOZXZxcER2WEt4dEZMRG82bmgyUWFGUnVwaENlTXZxV29wTHJ1a3pvMndlbHEzZlZYbnh2bDFhY2dWY3BkbG1KSHpWWml3VDlZcU1lNVFEVmUybloxTksxdk5B?oc=5",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T17:00:00Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 40,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 40,
+      "displayedAt": "2026-12-17T08:59:29Z",
+      "sourceDisplayedAt": "2026-12-17T08:59:29Z",
+      "sourceIsNew": true
+    },
+    {
       "id": "burlison-seeks-records-from-13-organizations-in-ufo-investigation",
       "title": "Burlison Seeks Records From 13 Organizations in UFO Investigation",
       "source": "Howl.Link",
@@ -804,38 +827,32 @@
     "file-release-department-of-war-publishes-seventh-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future."
   },
   "notificationBatch": {
-    "timestamp": "2026-12-16T20:06:27Z",
+    "timestamp": "2026-12-17T08:59:29Z",
     "ids": [
-      "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
-      "burlison-seeks-records-from-13-organizations-in-ufo-investigation"
+      "ufos-undisclosed-a-vice-news-investigation-to-tackle-debate-over-unidentified-aerial-phenomena-in-6-part-series-exclusive"
     ],
     "articles": [
       {
-        "id": "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
-        "title": "Alien Body Recovered From Crashed UFO? 2006 Email From Bush Library Disclosed In Latest UAP Files",
-        "source": "Mashable India"
-      },
-      {
-        "id": "burlison-seeks-records-from-13-organizations-in-ufo-investigation",
-        "title": "Burlison Seeks Records From 13 Organizations in UFO Investigation",
-        "source": "Howl.Link"
+        "id": "ufos-undisclosed-a-vice-news-investigation-to-tackle-debate-over-unidentified-aerial-phenomena-in-6-part-series-exclusive",
+        "title": "‘UFOs Undisclosed: A Vice News Investigation’ to Tackle Debate Over Unidentified Aerial Phenomena in 6-Part Series (EXCLUSIVE)",
+        "source": "Variety"
       }
     ]
   },
   "scanMeta": {
-    "broadArticles": 323,
-    "broadTopics": 157,
+    "broadArticles": 419,
+    "broadTopics": 192,
     "notificationArticles": 2,
     "notificationTopics": 2,
-    "newNotificationTopics": 1,
-    "appTopics": 11,
+    "newNotificationTopics": 0,
+    "appTopics": 12,
     "retentionDays": 14,
     "summaryPolicy": "Only article-content summaries are app-eligible; metadata/headline fallback text is rejected later by summary_quality_gate.py.",
     "filters": "UAP relevance plus entertainment/gaming/fiction exclusion",
     "quality": "Exact point breakdown per article: UAP relevance, official institutions, source trust, independent source count, topic clustering",
     "splitUnrelatedGroupedSources": 7,
     "splitGroupedSourcesPolicy": "specific_story_signature_or_title_description_summary_similarity_before_enrichment_v7",
-    "regroupedTopics": 4,
+    "regroupedTopics": 6,
     "topicRegrouping": "title_summary_story_signature_v8_distinctive_moon_uap",
     "topicGroupingPolicy": "specific_story_signature_or_title_summary_similarity; broad_disclosure_terms_do_not_group_ukraine_japan_us_file_release_or_avi_moon_lights",
     "normalizedClusters": "generic_story_similarity_v3_dedupe_summary",
@@ -843,15 +860,15 @@
     "qualityBalance": "source_strength_event_type_v1",
     "summaryRepair": {
       "policy": "repair_after_cluster_normalization_v7_reuse_same_story_summary",
-      "attempts": 10,
+      "attempts": 11,
       "repaired": 0,
       "fallbackRepaired": 0,
-      "missing": 10
+      "missing": 11
     },
     "summaryQualityGate": {
       "policy": "reject_extraction_noise_and_cross_article_summary_mismatches_v4",
-      "kept": 11,
-      "missing": 10,
+      "kept": 12,
+      "missing": 11,
       "missingItems": [
         {
           "id": "who-is-david-grusch-the-ufo-whistleblower-who-took-his-claims-to-congress",
@@ -902,6 +919,12 @@
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
+          "id": "ufos-undisclosed-a-vice-news-investigation-to-tackle-debate-over-unidentified-aerial-phenomena-in-6-part-series-exclusive",
+          "title": "‘UFOs Undisclosed: A Vice News Investigation’ to Tackle Debate Over Unidentified Aerial Phenomena in 6-Part Series (EXCLUSIVE)",
+          "source": "Variety",
+          "reason": "missing_or_mismatched_article_content_summary"
+        },
+        {
           "id": "burlison-seeks-records-from-13-organizations-in-ufo-investigation",
           "title": "Burlison Seeks Records From 13 Organizations in UFO Investigation",
           "source": "Howl.Link",
@@ -917,15 +940,15 @@
     },
     "finalFeedIntegrity": {
       "policy": "prune_unrelated_sources_merge_same_story_recalculate_quality_v12_lake_huron_la_sighting_signatures",
-      "inputArticles": 15,
-      "outputArticles": 14,
+      "inputArticles": 16,
+      "outputArticles": 15,
       "preservedSourceSummaries": 1
     },
     "finalAppFeedContract": {
       "policy": "display_ready_feed_v4_keep_war_release_source_summary",
-      "inputArticles": 14,
-      "outputArticles": 14,
-      "missingSummaries": 13,
+      "inputArticles": 15,
+      "outputArticles": 15,
+      "missingSummaries": 14,
       "sort": "quality_desc_then_publishedAt_desc",
       "summary": "article_content_summary_preferred_missing_summary_placeholder_allowed",
       "newBadge": "displayedAt_24h_window",
@@ -937,8 +960,8 @@
     },
     "finalVisibleSummarySync": {
       "policy": "validated_summaries_then_source_count_quality_date_sort_v3",
-      "updatedArticles": 10,
-      "clearedTranslations": 10,
+      "updatedArticles": 11,
+      "clearedTranslations": 11,
       "reorderedBySourceCount": true
     },
     "relatedSourceBackfill": {
@@ -959,22 +982,22 @@
     },
     "finalClusterGuard": {
       "policy": "title_summary_cluster_guard_v3_linear_source_scoring",
-      "inputArticles": 10,
-      "outputArticles": 10,
+      "inputArticles": 11,
+      "outputArticles": 11,
       "mergedTopics": 0,
       "prunedSources": 0,
       "clearedSummaries": 0
     },
     "unreachableArticleFilter": {
       "policy": "remove_unavailable_source_pages_before_retention_v1",
-      "inputArticles": 10,
+      "inputArticles": 11,
       "removedArticles": 0,
       "removedTitles": []
     },
     "retainedAppArticles": {
       "policy": "visible_app_articles_retained_for_14_days_after_final_cluster_cleanup_v4_merge_same_story_retained_duplicates",
-      "archiveCandidates": 9,
-      "currentBeforeRestore": 10,
+      "archiveCandidates": 11,
+      "currentBeforeRestore": 11,
       "restoredArticles": 1,
       "blockedUnreachableTitles": 0,
       "mergedDuplicateVisibleArticles": 0,
@@ -988,26 +1011,26 @@
       "relocatedAlienGovImmigrationSources": 0,
       "removedUnrelatedAlienGovClusterSources": 0,
       "restoredDepartmentFileReleaseSources": 0,
-      "articlesRefreshed": 11
+      "articlesRefreshed": 12
     },
     "sourceNewBadge": {
       "policy": "source_displayedAt_24h_window",
-      "updatedTopics": 11,
-      "newSources": 3
+      "updatedTopics": 12,
+      "newSources": 2
     },
     "newMarkerNormalization": {
       "policy": "new_only_for_notification_topics_or_sources_new_vs_previous_feed",
-      "correctedExistingTopics": 11,
+      "correctedExistingTopics": 12,
       "newTopics": 0,
       "topicsWithNewSources": 0
     },
     "finalNewEvents": {
       "policy": "new_marker_for_stable_topics_or_sources_not_seen_before_v2_ignore_rss_date_resurface",
-      "notifications": 2,
-      "freshSources": 2,
+      "notifications": 1,
+      "freshSources": 1,
       "correctedOldSourceMarkers": 0,
       "resurfacedSeenItemsSuppressed": 0,
-      "seededSeenFromPreviousFeed": 38
+      "seededSeenFromPreviousFeed": 42
     }
   },
   "translations": {
@@ -1020,7 +1043,7 @@
       },
       "de": {
         "title": "Das Kriegsministerium veröffentlicht die siebte Veröffentlichung von Dateien zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
-        "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert bleibt und dass weitere Dateien fortlaufend veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
+        "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert ist und dass nach und nach weitere Dateien veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
         "sourceHash": "4bb758d01ddb20b33b3a9e479df8b0c1850065d6",
         "provider": "google"
       }
