@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T08:57:17Z",
+  "timestamp": "2026-12-18T16:33:41Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -149,8 +149,7 @@
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
           "publishedAt": "2026-11-22T08:00:00Z",
-          "displayedAt": "2026-12-16T13:47:52Z",
-          "isNew": true
+          "displayedAt": "2026-11-22T08:00:00Z"
         },
         {
           "title": "Pentagon UAP files part 7: Silent black triangles",
@@ -209,10 +208,10 @@
         "files",
         "pentagon"
       ],
-      "sourceQuality": 65,
       "summaryStatus": {
         "articleContentSummary": "missing"
       },
+      "sourceQuality": 65,
       "displayedAt": "2026-12-17T17:00:37Z"
     },
     {
