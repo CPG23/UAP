@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T17:47:17Z",
+  "timestamp": "2026-12-23T09:17:10Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -299,6 +299,38 @@
       },
       "sourceQuality": 54,
       "displayedAt": "2026-12-16T20:06:27Z"
+    },
+    {
+      "id": "film-the-lights-above-the-lake-this-cheerily-offbeat-film-makes-me-want-to-believe-in-ufos",
+      "title": "The Lights Above the Lake: This cheerily offbeat film makes me want to believe in UFOs",
+      "source": "The Irish Times",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLW9wT0ZsU1FtMnowd1p0VW1ZUGRZeWR4UGJOc201amhqRFBnVWhfYS1zWjgtNmVuNHRIaUtYQnR3TkFIbVdhWXVDemZRQ0d1NjM3WUtkMVlPZTFqanVwYXllTEZYb01uYnRFYWY2Z19oUmQxYXZrZklxY3dmRGZrazNQcmhvQ3Nram5kYUZudzBrTFUtRUJqUW1GYm5PbWNnQmVXbFJTaVhLY2ZjRHBVRTJNWWFEa3ZZX3lQaThPZl82WGtIdVlwZmJVSVRpaWlVemowYmo2aVA?oc=5",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T22:27:09Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 40,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 40,
+      "displayedAt": "2026-12-23T09:17:10Z"
     },
     {
       "id": "ufos-undisclosed-a-vice-news-investigation-to-tackle-debate-over-unidentified-aerial-phenomena-in-6-part-series-exclusive",
