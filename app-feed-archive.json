@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T09:17:10Z",
+  "timestamp": "2026-12-23T17:40:41Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -83,70 +83,6 @@
       "displayedAt": "2026-12-17T17:00:37Z"
     },
     {
-      "id": "newly-released-2006-ufo-email-to-white-house-official-contains-jaw-dropping-alien-body-claim",
-      "title": "Newly released 2006 UFO email to White House official contains jaw-dropping ‘alien body’ claim",
-      "source": "New York Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFJBUUlWLXkzWXRubUdvdHVVQXY5WHlyOUo5Q195dm5FaWpFemllRUVCZlVrc1B2Z0FrT1lDc0pnVHJMR0lXY0E4TmJvRmJYYWFOVzFOOWpSdWRSTnl3V0ozOGZkYTJQRUJral9HSHJUREFPQlhNbjZFWGxJTUR0algxVVJRMXNvTVM1eTNsZWh0SWlBZmlMM3dnbHF1anFBRmhySGZjbkk2YTAtYkVPZ19PSU82Sjk2?oc=5",
-      "date": "2026-12-12",
-      "publishedAt": "2026-12-12T17:28:16Z",
-      "summary": "",
-      "mentions": 2,
-      "otherSources": [
-        {
-          "title": "US UFO Archives: 2006 Email Claims Government Recovered 'Alien Body'",
-          "source": "Unboxholics",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
-          "publishedAt": "2026-12-15T20:19:00Z"
-        }
-      ],
-      "clusterTitles": [
-        "US UFO Archives: 2006 Email Claims Government Recovered 'Alien Body'"
-      ],
-      "quality": 59,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 3,
-          "text": "ALIEN als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 2,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Quelle",
-          "points": 9,
-          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        },
-        {
-          "label": "Mehrere Quellen",
-          "points": 5,
-          "text": "2 Quellen im aktuellen Feed."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "ALIEN"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 59,
-      "displayedAt": "2026-12-15T22:18:13Z"
-    },
-    {
       "id": "sighting-trump-s-latest-file-dump-resurfaces-a-paranormal-number-of-ufo-sightings-in-1952",
       "title": "Trump’s Latest File Dump Resurfaces a Paranormal Number of UFO Sightings in 1952",
       "source": "U.S. News & World Report",
@@ -194,7 +130,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 59,
-      "displayedAt": "2026-12-22T17:47:17Z"
+      "displayedAt": "2026-12-22T17:47:17Z",
+      "sourceDisplayedAt": "2026-12-22T17:47:17Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "who-is-jon-kosloski-the-nsa-scientist-who-runs-the-pentagon-s-ufo-office",
@@ -251,6 +189,66 @@
       "displayedAt": "2026-12-18T08:57:17Z"
     },
     {
+      "id": "newly-released-2006-ufo-email-to-white-house-official-contains-jaw-dropping-alien-body-claim",
+      "title": "Newly released 2006 UFO email to White House official contains jaw-dropping ‘alien body’ claim",
+      "source": "New York Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFJBUUlWLXkzWXRubUdvdHVVQXY5WHlyOUo5Q195dm5FaWpFemllRUVCZlVrc1B2Z0FrT1lDc0pnVHJMR0lXY0E4TmJvRmJYYWFOVzFOOWpSdWRSTnl3V0ozOGZkYTJQRUJral9HSHJUREFPQlhNbjZFWGxJTUR0algxVVJRMXNvTVM1eTNsZWh0SWlBZmlMM3dnbHF1anFBRmhySGZjbkk2YTAtYkVPZ19PSU82Sjk2?oc=5",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T17:28:16Z",
+      "summary": "",
+      "mentions": 2,
+      "otherSources": [
+        {
+          "title": "US UFO Archives: 2006 Email Claims Government Recovered 'Alien Body'",
+          "source": "Unboxholics",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjN4ZWpTU3hDcjZBUGVQRnNZOWJna2k5Y3lpUFUzNlNkUmx2SGlUOGpNT2dsV0psNGRPWEg3MnVWZzNDQ2ZYQVFCbGVGYmc0WGw3Z25jZS0wOTNEMG1FeF96dVhFUDR2bS1XaVE0SWMwelNQZUlZSGxQdHpKdFQwN0Q5Nm9YZjFPbGZUR254TmpCUUI2TEN5XzRZcw?oc=5",
+          "publishedAt": "2026-12-15T20:19:00Z",
+          "displayedAt": "2026-12-15T20:19:00Z"
+        }
+      ],
+      "clusterTitles": [
+        "US UFO Archives: 2006 Email Claims Government Recovered 'Alien Body'"
+      ],
+      "quality": 54,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "ALIEN als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Quelle",
+          "points": 9,
+          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "ALIEN"
+      ],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 54,
+      "displayedAt": "2026-12-15T22:18:13Z"
+    },
+    {
       "id": "alien-body-recovered-from-crashed-ufo-2006-email-from-bush-library-disclosed-in-latest-uap-files",
       "title": "Alien Body Recovered From Crashed UFO? 2006 Email From Bush Library Disclosed In Latest UAP Files",
       "source": "Mashable India",
@@ -299,6 +297,38 @@
       },
       "sourceQuality": 54,
       "displayedAt": "2026-12-16T20:06:27Z"
+    },
+    {
+      "id": "the-galileo-project-observatory-does-not-confirm-ufos-above-arlington-winchester-massachusetts-avi-loeb",
+      "title": "The Galileo Project Observatory Does Not Confirm UFOs Above Arlington & Winchester, Massachusetts… - Avi Loeb",
+      "source": "Avi Loeb – Medium",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTjRmUGRuSmlwSHVNZ1ZDNDV4MHctaFpPUEVncTB3OFZ5TGEwcjEyVG13NnozZU1fOElXWm5td1dCTjhBbjhJRmItXzlmX1BteWlUUEkyNGRtSjFZalVVYUJoVWVQOGVxYmV0a0w0bkZybFhEUzFRdGdIbHByc2dPVkF4ZHg4YWUtY05UOUp6X3N2cTlGTFdOaklvTmRSQ29kSE0wSV9ZbTF5aGI2TUlTT0dQYWFCdkZSWHdDcXI4LUpqSV9uVUJXaTZhQTJYRzdo?oc=5",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T18:39:04Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 40,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 40,
+      "displayedAt": "2026-12-23T17:40:41Z"
     },
     {
       "id": "film-the-lights-above-the-lake-this-cheerily-offbeat-film-makes-me-want-to-believe-in-ufos",
