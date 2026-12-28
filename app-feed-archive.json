@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T17:12:15Z",
+  "timestamp": "2026-12-28T10:30:58Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -432,7 +432,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 40,
-      "displayedAt": "2026-12-16T20:06:27Z"
+      "displayedAt": "2026-12-16T20:06:27Z",
+      "sourceDisplayedAt": "2026-12-16T20:06:27Z",
+      "retainedFromPreviousScan": true
     }
   ]
 }
