@@ -1,89 +1,7 @@
 {
-  "timestamp": "2026-12-30T10:01:22Z",
+  "timestamp": "2026-12-30T18:11:51Z",
   "retentionDays": 14,
   "articles": [
-    {
-      "id": "pentagon-uap-files-part-9-1952-flying-saucer-wave-and-more",
-      "title": "Pentagon UAP files part 9: 1952 flying saucer wave and more",
-      "source": "EarthSky",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejJVWlMtclpsVTJTNVRhQXlrNFpiU3U2WlFpQVQ5YTBVNFd0TElzWnZrUVhfU2tMMktTeXlPNGczNzNaM2pxTGJGRFNsR3NFNlM3WEhjSVFFZU1Vd2tEbTE1bVhGUGpzVXpmOGtJOU9HVmFiMzZTSXV0eUtuRkhtTWNSS3Y?oc=5",
-      "date": "2026-12-11",
-      "publishedAt": "2026-12-16T12:41:21Z",
-      "summary": "",
-      "mentions": 3,
-      "otherSources": [
-        {
-          "title": "Pentagon UAP files part 8: Radar track analysis and more",
-          "source": "EarthSky",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWJibXhfdU51QnBoRVktdlBWMHBITmhlVlctTkh6emJ3cXc1OHdURmdTYnpUa20ya0pOVUF2clFhV2poUlRsekhxX2t0VFRSSkZkN1FXbDQ1cDNDZFVqTmQzdmh0SzdfN3k5WFhLRDhmNFFWcEpDaUFqSXM5dzlqNW53c2lMTVE?oc=5",
-          "publishedAt": "2026-11-22T08:00:00Z",
-          "displayedAt": "2026-11-22T08:00:00Z"
-        },
-        {
-          "title": "Pentagon UAP files part 7: Silent black triangles",
-          "source": "EarthSky",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56UTZJeUJSM1RLQklheXNvWWlyY050ZnJZV2gzQ3QxaENudkpORDdWc3g5a1NzcllxVjE1NDAtbVl4R0paamlCZFFUZFFfREZodHhwWnFkWkQwZHFQQy10LVNtdlMwUnpLVDRBRmw3b2tFc1U?oc=5",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56UTZJeUJSM1RLQklheXNvWWlyY050ZnJZV2gzQ3QxaENudkpORDdWc3g5a1NzcllxVjE1NDAtbVl4R0paamlCZFFUZFFfREZodHhwWnFkWkQwZHFQQy10LVNtdlMwUnpLVDRBRmw3b2tFc1U?oc=5",
-          "publishedAt": "2026-10-25T07:00:00Z",
-          "displayedAt": "2026-10-25T07:00:00Z"
-        }
-      ],
-      "clusterTitles": [
-        "Pentagon UAP files part 8: Radar track analysis and more",
-        "Pentagon UAP files part 7: Silent black triangles"
-      ],
-      "quality": 70,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 6,
-          "text": "PENTAGON, SIGHTINGS als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Offiziell",
-          "points": 4,
-          "text": "PENTAGON als offizieller Kontext erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 4,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        },
-        {
-          "label": "Behörde im Titel",
-          "points": 6,
-          "text": "Eine wichtige offizielle Stelle steht direkt im Titel."
-        },
-        {
-          "label": "Mehrere Quellen",
-          "points": 10,
-          "text": "3 Quellen im aktuellen Feed."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "files",
-        "pentagon"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 70,
-      "displayedAt": "2026-12-17T17:00:37Z",
-      "sourceDisplayedAt": "2026-12-16T13:47:52Z",
-      "retainedFromPreviousScan": true
-    },
     {
       "id": "sighting-trump-s-latest-file-dump-resurfaces-a-paranormal-number-of-ufo-sightings-in-1952",
       "title": "Trump’s Latest File Dump Resurfaces a Paranormal Number of UFO Sightings in 1952",
@@ -132,7 +50,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 59,
-      "displayedAt": "2026-12-22T17:47:17Z"
+      "displayedAt": "2026-12-22T17:47:17Z",
+      "sourceDisplayedAt": "2026-12-22T17:47:17Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "cryopreserved-specimens-ufo-whistleblower-describes-evidence-on-recovered-biological-metal-he-himself-investigated",
@@ -243,6 +163,50 @@
       "displayedAt": "2026-12-18T08:57:17Z"
     },
     {
+      "id": "sighting-from-an-anglesey-disc-to-a-llandudno-orb-the-ufos-spotted-over-north-wales-skies",
+      "title": "From an Anglesey 'disc' to a Llandudno 'orb' - the UFOs spotted over North Wales skies",
+      "source": "North Wales Live",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmhzcEJmUkdOSld0OFE4cW1mLUZ1ZkktRVkzSzluZ3JBaW9hb2RXX2NYWVQtV2RidUdFbzlxNmxrVjZuUVFBVV85clBMc2lCZjFQdlpPekswTjRrWnQyZzZGMElqaExQemJBZ3NVNjdDcV9DbVJMaVp1dGNrb0FYLXNOZ0l6NmF1OTVMdXREWmx6R2hNUlE?oc=5",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T07:06:52Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 45,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Begriffe",
+          "points": 3,
+          "text": "ORB als relevante Themenbegriffe erkannt."
+        },
+        {
+          "label": "Titel",
+          "points": 2,
+          "text": "Relevante Begriffe stehen direkt im Titel."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [
+        "ORB"
+      ],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 45,
+      "displayedAt": "2026-12-30T18:11:51Z"
+    },
+    {
       "id": "how-many-ufos-were-reported-over-indiana-in-2026",
       "title": "How Many UFOs Were Reported Over Indiana in 2026?",
       "source": "WKFR",
@@ -337,6 +301,38 @@
       },
       "sourceQuality": 40,
       "displayedAt": "2026-12-22T18:39:04Z"
+    },
+    {
+      "id": "12-witnesses-across-two-massachusetts-towns-filed-nuforc-reports-describing-a-silent-black-triangle-ufo",
+      "title": "12 Witnesses Across Two Massachusetts Towns Filed NUFORC Reports Describing a Silent Black Triangle UFO",
+      "source": "International Business Times UK",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2lBbHlrM0VyMGdRSDEtbHlHcE9DajBtTnNfLXRCYTdCQVI0MGwzUC04Q1ROWERtWno1OGJ3M2FocHZPMHZvSDdNbTQ2aDgwdFA5QVpNNEdEUFA1LTVfOGhRdm9GWVVwd1M0NzNDYjRrYmlFeXdoQTh6aTFFWjhzY3FBWE9EV2NRdDlsX2RXN3dpa3JwY3NhanNXajFVeFlOYjNMZ3l6X0NoSEV4RmItVVkwbWtVLUpSbkpxX01MTExsaVY2OXRPWENINA?oc=5",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T10:45:02Z",
+      "summary": "",
+      "mentions": 1,
+      "otherSources": [],
+      "clusterTitles": [],
+      "quality": 40,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 40,
+      "displayedAt": "2026-12-30T18:11:51Z"
     }
   ]
 }
