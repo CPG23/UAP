@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T18:19:41Z",
+  "timestamp": "2027-01-01T10:25:01Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -109,62 +109,6 @@
       "displayedAt": "2026-12-26T09:11:43Z"
     },
     {
-      "id": "who-is-jon-kosloski-the-nsa-scientist-who-runs-the-pentagon-s-ufo-office",
-      "title": "Who Is Jon Kosloski? The NSA Scientist Who Runs the Pentagon’s UFO Office",
-      "source": "Curiosmos",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44OHBmNXlSLV94SkE3OThGaW8zQTlndmYzeGhGQmliZ2dvMkF2S2JUX0Npb3BWMnZCczlDT3lpdmdFMy1zeC1JRGRoQQ?oc=5",
-      "date": "2026-12-17",
-      "publishedAt": "2026-12-17T18:30:00Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 55,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 3,
-          "text": "PENTAGON als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Offiziell",
-          "points": 4,
-          "text": "PENTAGON als offizieller Kontext erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 2,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        },
-        {
-          "label": "Behörde im Titel",
-          "points": 6,
-          "text": "Eine wichtige offizielle Stelle steht direkt im Titel."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "PENTAGON"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 55,
-      "displayedAt": "2026-12-18T08:57:17Z",
-      "sourceDisplayedAt": "2026-12-18T08:57:17Z",
-      "retainedFromPreviousScan": true
-    },
-    {
       "id": "ufo-expert-predicts-crazy-ride-in-2027-elizabeth-vargas-reports",
       "title": "UFO expert predicts ‘crazy ride’ in 2027 | Elizabeth Vargas Reports",
       "source": "NewsNation",
@@ -179,7 +123,9 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0ZNNmJaYWVwZnZXTkV5TzVERUdOaEotSDZVVm5qRW5tbWtHdndQMWxoVUgxai1LR2thZTNxelpWVEMyS21yaE5NR01XVVlObGJ2c0ZSajBSWUZRbEtvUnFHVXc1bFE0eTU2d1JsVjd5RHV3d1JFZnhhYmhuRGliaElUM21uMEcwVEZUV2tn0gGTAUFVX3lxTE5IdWpfYXRTQTREMHlqa081bk9pSERTQWRkQmNhbVdTcVdqZU1tNDZfTGN5Z05vOXNrWlVLT2p5MjhVRkt1YmFmM3dQdHpvV2xtbm41S3FVZFZ4bWJMN3Jqdng1aU56Z1Q4OU9MbVptR3RDMkZmZU4zS3VzUnRqelV4RS1kYTB2NmpkMjNONXE1ZEFDaw?oc=5",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0ZNNmJaYWVwZnZXTkV5TzVERUdOaEotSDZVVm5qRW5tbWtHdndQMWxoVUgxai1LR2thZTNxelpWVEMyS21yaE5NR01XVVlObGJ2c0ZSajBSWUZRbEtvUnFHVXc1bFE0eTU2d1JsVjd5RHV3d1JFZnhhYmhuRGliaElUM21uMEcwVEZUV2tn0gGTAUFVX3lxTE5IdWpfYXRTQTREMHlqa081bk9pSERTQWRkQmNhbVdTcVdqZU1tNDZfTGN5Z05vOXNrWlVLT2p5MjhVRkt1YmFmM3dQdHpvV2xtbm41S3FVZFZ4bWJMN3Jqdng1aU56Z1Q4OU9MbVptR3RDMkZmZU4zS3VzUnRqelV4RS1kYTB2NmpkMjNONXE1ZEFDaw?oc=5",
           "source": "NewsNation",
-          "publishedAt": "2026-12-31T05:28:08Z"
+          "publishedAt": "2026-12-31T05:28:08Z",
+          "displayedAt": "2026-12-31T09:55:58Z",
+          "isNew": true
         }
       ],
       "clusterTitles": [
@@ -214,7 +160,54 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 54,
-      "displayedAt": "2026-12-31T18:19:41Z"
+      "displayedAt": "2026-12-31T03:07:56Z"
+    },
+    {
+      "id": "green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year",
+      "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year",
+      "source": "The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWFid2ZBei1UOUZQckZqaDFLaENOd2ZfQVVEN25jSkQyMVNZc1B2ZTRLY2p2T3lvczVMTTBIU2E2VlpOZ052UXVXbGNaYlVmZ2JfcU16SlpBQ1N2Sl9IaHM5VWZvTjA0NlAyQ1FpSGstNndWQWFlcE1Uc2FIWXVJX1pSaVg4UFc2N0hmcDFyM3B6cElWSldVSWxZZW4yN3ZpSkMyOVdCUVY4a01XUlNhN1dXTQ?oc=5",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T11:00:00Z",
+      "summary": "",
+      "mentions": 2,
+      "otherSources": [
+        {
+          "title": "'Green and red light, then a flash': PSNI logs seven UFO reports across 2026",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWQ4cERXeDdjdXFBSWJhUy1RREJBd0hxblkzTC04VGl3QTc0YzF2TXdIMlpVZHNvcjRmSldTRFNubDZzcWxCb25qMkQtRzluTENrUFNDQTBsbjVmUHkwekFHankzUUFyQldNU2hxZkNnOGZwMGhpaVN0Rk84TE9mTXV1QlEwYkF1N0hqNXhEczfSAZYBQVVfeXFMUFhHeWprZUU5YUpqOFZrQmltVWlDZV9SNlBFOUdhYUxNcklYMXZGa0ZvOFdpQVpVTUF5SHh3QnZjSFUzRy1ucnVheFJ1azVINWhic3NNNnRwNmJ6U1NId0pUR1ZXVW5GQmdYcHBQNGhoLUY1eS1IUTZhNTZsTERVRkZwMUxpR0laLWxhNWlHdGw5LTBFNzlB?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWQ4cERXeDdjdXFBSWJhUy1RREJBd0hxblkzTC04VGl3QTc0YzF2TXdIMlpVZHNvcjRmSldTRFNubDZzcWxCb25qMkQtRzluTENrUFNDQTBsbjVmUHkwekFHankzUUFyQldNU2hxZkNnOGZwMGhpaVN0Rk84TE9mTXV1QlEwYkF1N0hqNXhEczfSAZYBQVVfeXFMUFhHeWprZUU5YUpqOFZrQmltVWlDZV9SNlBFOUdhYUxNcklYMXZGa0ZvOFdpQVpVTUF5SHh3QnZjSFUzRy1ucnVheFJ1azVINWhic3NNNnRwNmJ6U1NId0pUR1ZXVW5GQmdYcHBQNGhoLUY1eS1IUTZhNTZsTERVRkZwMUxpR0laLWxhNWlHdGw5LTBFNzlB?oc=5",
+          "source": "Belfast Live",
+          "publishedAt": "2026-12-31T18:36:00Z"
+        }
+      ],
+      "clusterTitles": [
+        "'Green and red light, then a flash': PSNI logs seven UFO reports across 2026"
+      ],
+      "quality": 45,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        },
+        {
+          "label": "Mehrere Quellen",
+          "points": 5,
+          "text": "2 Quellen im aktuellen Feed."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 45,
+      "displayedAt": "2027-01-01T10:25:01Z"
     },
     {
       "id": "sighting-from-an-anglesey-disc-to-a-llandudno-orb-the-ufos-spotted-over-north-wales-skies",
@@ -268,7 +261,7 @@
       "source": "USA Herald",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKSVF4bU1kcTFkQ0J6SFR0dzR3bWhERlZoZkp4M2lpSDdnMG4tMDg3Q3NNc002ZFVEMF9ERnFoU2Z0ekxwSUJJcnhHb29OWFNPLXBiOEVnUWU?oc=5",
       "date": "2026-12-31",
-      "publishedAt": "2026-12-31T17:28:43Z",
+      "publishedAt": "2026-12-31T17:29:19Z",
       "summary": "",
       "mentions": 1,
       "otherSources": [],
@@ -301,38 +294,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGJkRHdxRTJfUmRKNzdGeG5tWnJBNnR1cV9nZGhvOHdLR3A2RnJ2SzZkSHotN0U1RDFCdk0wYkh5YWZLTm1EbHViY0ZnYXhBSGpTTXRpV05saEREUWJFQ1dtUDdCMWdaM0RwMHRjUExUeXdnaXpMcXhVWEM5d2ZDa1dmUGhSRzZibkpCc2NuclZ4QlBGRDlva3lHbW4xT1JXZng4cmRlbVpkenNJNTczaC0zbU5nYUt5QUZrN1ZQT3RzaUNsN29lNHFRNk4xVmlXZTU5eGZkbw?oc=5",
       "date": "2026-12-31",
       "publishedAt": "2026-12-31T11:36:27Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 40,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 40,
-      "displayedAt": "2026-12-31T18:19:41Z"
-    },
-    {
-      "id": "green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year",
-      "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year",
-      "source": "The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWFid2ZBei1UOUZQckZqaDFLaENOd2ZfQVVEN25jSkQyMVNZc1B2ZTRLY2p2T3lvczVMTTBIU2E2VlpOZ052UXVXbGNaYlVmZ2JfcU16SlpBQ1N2Sl9IaHM5VWZvTjA0NlAyQ1FpSGstNndWQWFlcE1Uc2FIWXVJX1pSaVg4UFc2N0hmcDFyM3B6cElWSldVSWxZZW4yN3ZpSkMyOVdCUVY4a01XUlNhN1dXTQ?oc=5",
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-31T11:00:00Z",
       "summary": "",
       "mentions": 1,
       "otherSources": [],

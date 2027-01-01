@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T18:19:41Z",
+  "timestamp": "2027-01-01T10:25:01Z",
   "articles": [
     {
       "id": "file-release-department-of-war-publishes-second-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo",
@@ -216,10 +216,10 @@
           "provider": "original"
         },
         "de": {
-          "title": "Das Verteidigungsministerium veröffentlicht die zweite Ausgabe der Akten zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
-          "summary": "Das Kriegsministerium gibt an, dass es die zweite Veröffentlichung von freigegebenen und historischen Akten zu nicht identifizierten anomalen Phänomenen im Rahmen des Presidential Unsealing and Reporting System for UAP Encounters, kurz PURSUE, veröffentlicht. In der Mitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO zu finden ist und dass weitere Akten nach und nach veröffentlicht werden. Sean Parnell, Assistent des Kriegsministers für Öffentlichkeitsarbeit und Hauptsprecher des Pentagons als Quelle der Aussage genannt wird.",
+          "title": "Das Kriegsministerium veröffentlicht die zweite Veröffentlichung von Dateien zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
+          "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert ist und dass nach und nach weitere Dateien veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
           "sourceHash": "1eabc4bbacd83720981740a2605ebb783b94c015",
-          "provider": "mymemory"
+          "provider": "google"
         }
       }
     },
@@ -277,6 +277,57 @@
       "sourceQuality": 54,
       "displayedAt": "2026-12-31T03:07:56Z",
       "sourceDisplayedAt": "2026-12-31T09:55:58Z",
+      "sourceIsNew": true
+    },
+    {
+      "id": "green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year",
+      "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year",
+      "source": "The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWFid2ZBei1UOUZQckZqaDFLaENOd2ZfQVVEN25jSkQyMVNZc1B2ZTRLY2p2T3lvczVMTTBIU2E2VlpOZ052UXVXbGNaYlVmZ2JfcU16SlpBQ1N2Sl9IaHM5VWZvTjA0NlAyQ1FpSGstNndWQWFlcE1Uc2FIWXVJX1pSaVg4UFc2N0hmcDFyM3B6cElWSldVSWxZZW4yN3ZpSkMyOVdCUVY4a01XUlNhN1dXTQ?oc=5",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T11:00:00Z",
+      "summary": "",
+      "mentions": 2,
+      "otherSources": [
+        {
+          "title": "'Green and red light, then a flash': PSNI logs seven UFO reports across 2026",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWQ4cERXeDdjdXFBSWJhUy1RREJBd0hxblkzTC04VGl3QTc0YzF2TXdIMlpVZHNvcjRmSldTRFNubDZzcWxCb25qMkQtRzluTENrUFNDQTBsbjVmUHkwekFHankzUUFyQldNU2hxZkNnOGZwMGhpaVN0Rk84TE9mTXV1QlEwYkF1N0hqNXhEczfSAZYBQVVfeXFMUFhHeWprZUU5YUpqOFZrQmltVWlDZV9SNlBFOUdhYUxNcklYMXZGa0ZvOFdpQVpVTUF5SHh3QnZjSFUzRy1ucnVheFJ1azVINWhic3NNNnRwNmJ6U1NId0pUR1ZXVW5GQmdYcHBQNGhoLUY1eS1IUTZhNTZsTERVRkZwMUxpR0laLWxhNWlHdGw5LTBFNzlB?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWQ4cERXeDdjdXFBSWJhUy1RREJBd0hxblkzTC04VGl3QTc0YzF2TXdIMlpVZHNvcjRmSldTRFNubDZzcWxCb25qMkQtRzluTENrUFNDQTBsbjVmUHkwekFHankzUUFyQldNU2hxZkNnOGZwMGhpaVN0Rk84TE9mTXV1QlEwYkF1N0hqNXhEczfSAZYBQVVfeXFMUFhHeWprZUU5YUpqOFZrQmltVWlDZV9SNlBFOUdhYUxNcklYMXZGa0ZvOFdpQVpVTUF5SHh3QnZjSFUzRy1ucnVheFJ1azVINWhic3NNNnRwNmJ6U1NId0pUR1ZXVW5GQmdYcHBQNGhoLUY1eS1IUTZhNTZsTERVRkZwMUxpR0laLWxhNWlHdGw5LTBFNzlB?oc=5",
+          "source": "Belfast Live",
+          "publishedAt": "2026-12-31T18:36:00Z",
+          "displayedAt": "2027-01-01T10:25:01Z",
+          "isNew": true
+        }
+      ],
+      "clusterTitles": [
+        "'Green and red light, then a flash': PSNI logs seven UFO reports across 2026"
+      ],
+      "quality": 45,
+      "qualityBreakdown": [
+        {
+          "label": "Basis",
+          "points": 27,
+          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
+        },
+        {
+          "label": "Starker Titel",
+          "points": 13,
+          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
+        },
+        {
+          "label": "Mehrere Quellen",
+          "points": 5,
+          "text": "2 Quellen im aktuellen Feed."
+        }
+      ],
+      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
+      "matchedTerms": [],
+      "summaryStatus": {
+        "articleContentSummary": "missing"
+      },
+      "sourceQuality": 45,
+      "displayedAt": "2027-01-01T10:25:01Z",
+      "sourceDisplayedAt": "2026-12-31T18:19:41Z",
       "sourceIsNew": true
     },
     {
@@ -387,62 +438,6 @@
       "sourceDisplayedAt": "2026-12-26T09:11:43Z"
     },
     {
-      "id": "who-is-jon-kosloski-the-nsa-scientist-who-runs-the-pentagon-s-ufo-office",
-      "title": "Who Is Jon Kosloski? The NSA Scientist Who Runs the Pentagon’s UFO Office",
-      "source": "Curiosmos",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44OHBmNXlSLV94SkE3OThGaW8zQTlndmYzeGhGQmliZ2dvMkF2S2JUX0Npb3BWMnZCczlDT3lpdmdFMy1zeC1JRGRoQQ?oc=5",
-      "date": "2026-12-17",
-      "publishedAt": "2026-12-17T18:30:00Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 55,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 3,
-          "text": "PENTAGON als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Offiziell",
-          "points": 4,
-          "text": "PENTAGON als offizieller Kontext erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 2,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        },
-        {
-          "label": "Behörde im Titel",
-          "points": 6,
-          "text": "Eine wichtige offizielle Stelle steht direkt im Titel."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "PENTAGON"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 55,
-      "displayedAt": "2026-12-18T08:57:17Z",
-      "sourceDisplayedAt": "2026-12-18T08:57:17Z",
-      "retainedFromPreviousScan": true
-    },
-    {
       "id": "sighting-from-an-anglesey-disc-to-a-llandudno-orb-the-ufos-spotted-over-north-wales-skies",
       "title": "From an Anglesey 'disc' to a Llandudno 'orb' - the UFOs spotted over North Wales skies",
       "source": "North Wales Live",
@@ -486,8 +481,7 @@
       "sourceQuality": 45,
       "displayedAt": "2026-12-30T18:11:51Z",
       "sourceDisplayedAt": "2026-12-30T18:11:51Z",
-      "retainedFromPreviousScan": true,
-      "sourceIsNew": true
+      "retainedFromPreviousScan": true
     },
     {
       "id": "uap-and-ufo-classification-guide-skywatcher-identifies-nine-reported-patterns-in-unidentified-aerial-phenomena",
@@ -495,7 +489,7 @@
       "source": "USA Herald",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKSVF4bU1kcTFkQ0J6SFR0dzR3bWhERlZoZkp4M2lpSDdnMG4tMDg3Q3NNc002ZFVEMF9ERnFoU2Z0ekxwSUJJcnhHb29OWFNPLXBiOEVnUWU?oc=5",
       "date": "2026-12-31",
-      "publishedAt": "2026-12-31T17:28:43Z",
+      "publishedAt": "2026-12-31T17:29:19Z",
       "summary": "",
       "mentions": 1,
       "otherSources": [],
@@ -530,40 +524,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGJkRHdxRTJfUmRKNzdGeG5tWnJBNnR1cV9nZGhvOHdLR3A2RnJ2SzZkSHotN0U1RDFCdk0wYkh5YWZLTm1EbHViY0ZnYXhBSGpTTXRpV05saEREUWJFQ1dtUDdCMWdaM0RwMHRjUExUeXdnaXpMcXhVWEM5d2ZDa1dmUGhSRzZibkpCc2NuclZ4QlBGRDlva3lHbW4xT1JXZng4cmRlbVpkenNJNTczaC0zbU5nYUt5QUZrN1ZQT3RzaUNsN29lNHFRNk4xVmlXZTU5eGZkbw?oc=5",
       "date": "2026-12-31",
       "publishedAt": "2026-12-31T11:36:27Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 40,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 40,
-      "displayedAt": "2026-12-31T18:19:41Z",
-      "sourceDisplayedAt": "2026-12-31T18:19:41Z",
-      "sourceIsNew": true
-    },
-    {
-      "id": "green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year",
-      "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year",
-      "source": "The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWFid2ZBei1UOUZQckZqaDFLaENOd2ZfQVVEN25jSkQyMVNZc1B2ZTRLY2p2T3lvczVMTTBIU2E2VlpOZ052UXVXbGNaYlVmZ2JfcU16SlpBQ1N2Sl9IaHM5VWZvTjA0NlAyQ1FpSGstNndWQWFlcE1Uc2FIWXVJX1pSaVg4UFc2N0hmcDFyM3B6cElWSldVSWxZZW4yN3ZpSkMyOVdCUVY4a01XUlNhN1dXTQ?oc=5",
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-31T11:00:00Z",
       "summary": "",
       "mentions": 1,
       "otherSources": [],
@@ -688,8 +648,7 @@
       },
       "sourceQuality": 40,
       "displayedAt": "2026-12-30T18:11:51Z",
-      "sourceDisplayedAt": "2026-12-30T18:11:51Z",
-      "sourceIsNew": true
+      "sourceDisplayedAt": "2026-12-30T18:11:51Z"
     },
     {
       "id": "the-galileo-project-observatory-does-not-confirm-ufos-above-arlington-winchester-massachusetts",
@@ -729,23 +688,11 @@
     "file-release-department-of-war-publishes-second-release-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo": "The Department of War says it is publishing the second release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters, or PURSUE. The release states that the collection remains housed on WAR.GOV/UFO and that additional files will be released on a rolling basis. Assistant to the Secretary of War for Public Affairs and Chief Pentagon Spokesman Sean Parnell is named as the source of the statement. The Department says WAR.GOV/UFO has received over 1 billion hits worldwide since its May 8, 2026 launch, which it frames as evidence of major public interest in the topic and in the Trump administration's transparency effort. The statement adds that the Department of War and agency partners are working on a third UAP file release, which will be announced in the near future."
   },
   "notificationBatch": {
-    "timestamp": "2026-12-31T18:19:41Z",
+    "timestamp": "2027-01-01T10:25:01Z",
     "ids": [
-      "uap-and-ufo-classification-guide-skywatcher-identifies-nine-reported-patterns-in-unidentified-aerial-phenomena",
-      "sighting-flashing-lights-flying-discs-and-a-mother-ship-psni-received-seven-ufo-reports-this-year",
       "green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year"
     ],
     "articles": [
-      {
-        "id": "uap-and-ufo-classification-guide-skywatcher-identifies-nine-reported-patterns-in-unidentified-aerial-phenomena",
-        "title": "UAP and UFO Classification Guide: Skywatcher Identifies Nine Reported Patterns in Unidentified Aerial Phenomena",
-        "source": "USA Herald"
-      },
-      {
-        "id": "sighting-flashing-lights-flying-discs-and-a-mother-ship-psni-received-seven-ufo-reports-this-year",
-        "title": "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year",
-        "source": "BreakingNews.ie"
-      },
       {
         "id": "green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year",
         "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year",
@@ -754,19 +701,19 @@
     ]
   },
   "scanMeta": {
-    "broadArticles": 421,
-    "broadTopics": 190,
+    "broadArticles": 420,
+    "broadTopics": 187,
     "notificationArticles": 6,
     "notificationTopics": 6,
-    "newNotificationTopics": 4,
-    "appTopics": 13,
+    "newNotificationTopics": 2,
+    "appTopics": 12,
     "retentionDays": 14,
     "summaryPolicy": "Only article-content summaries are app-eligible; metadata/headline fallback text is rejected later by summary_quality_gate.py.",
     "filters": "UAP relevance plus entertainment/gaming/fiction exclusion",
     "quality": "Exact point breakdown per article: UAP relevance, official institutions, source trust, independent source count, topic clustering",
     "splitUnrelatedGroupedSources": 3,
     "splitGroupedSourcesPolicy": "specific_story_signature_or_title_description_summary_similarity_before_enrichment_v7",
-    "regroupedTopics": 4,
+    "regroupedTopics": 7,
     "topicRegrouping": "title_summary_story_signature_v8_distinctive_moon_uap",
     "topicGroupingPolicy": "specific_story_signature_or_title_summary_similarity; broad_disclosure_terms_do_not_group_ukraine_japan_us_file_release_or_avi_moon_lights",
     "normalizedClusters": "generic_story_similarity_v3_dedupe_summary",
@@ -774,15 +721,15 @@
     "qualityBalance": "source_strength_event_type_v1",
     "summaryRepair": {
       "policy": "repair_after_cluster_normalization_v7_reuse_same_story_summary",
-      "attempts": 12,
+      "attempts": 11,
       "repaired": 0,
       "fallbackRepaired": 0,
-      "missing": 12
+      "missing": 11
     },
     "summaryQualityGate": {
       "policy": "reject_extraction_noise_and_cross_article_summary_mismatches_v4",
-      "kept": 13,
-      "missing": 12,
+      "kept": 12,
+      "missing": 11,
       "missingItems": [
         {
           "id": "sighting-trump-s-latest-file-dump-resurfaces-a-paranormal-number-of-ufo-sightings-in-1952",
@@ -797,15 +744,15 @@
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
-          "id": "who-is-jon-kosloski-the-nsa-scientist-who-runs-the-pentagon-s-ufo-office",
-          "title": "Who Is Jon Kosloski? The NSA Scientist Who Runs the Pentagon’s UFO Office",
-          "source": "Curiosmos",
-          "reason": "missing_or_mismatched_article_content_summary"
-        },
-        {
           "id": "ufo-expert-predicts-crazy-ride-in-2027-elizabeth-vargas-reports",
           "title": "UFO expert predicts ‘crazy ride’ in 2027 | Elizabeth Vargas Reports",
           "source": "NewsNation",
+          "reason": "missing_or_mismatched_article_content_summary"
+        },
+        {
+          "id": "green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year",
+          "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year",
+          "source": "The Independent",
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
@@ -824,12 +771,6 @@
           "id": "sighting-flashing-lights-flying-discs-and-a-mother-ship-psni-received-seven-ufo-reports-this-year",
           "title": "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year",
           "source": "BreakingNews.ie",
-          "reason": "missing_or_mismatched_article_content_summary"
-        },
-        {
-          "id": "green-and-red-light-then-a-flash-psni-logs-seven-ufo-reports-across-year",
-          "title": "‘Green and red light, then a flash’ – PSNI logs seven UFO reports across year",
-          "source": "The Independent",
           "reason": "missing_or_mismatched_article_content_summary"
         },
         {
@@ -880,14 +821,14 @@
     },
     "finalVisibleSummarySync": {
       "policy": "validated_summaries_then_source_count_quality_date_sort_v3",
-      "updatedArticles": 12,
-      "clearedTranslations": 12,
+      "updatedArticles": 11,
+      "clearedTranslations": 11,
       "reorderedBySourceCount": true
     },
     "relatedSourceBackfill": {
       "policy": "same_story_google_news_and_official_source_backfill_v2_strict_existing_sources",
-      "updatedTopics": 2,
-      "addedSources": 19,
+      "updatedTopics": 1,
+      "addedSources": 18,
       "maxSourcesPerArticle": 18
     },
     "fileReleaseConsolidation": {
@@ -916,15 +857,14 @@
     },
     "retainedAppArticles": {
       "policy": "visible_app_articles_retained_for_14_days_after_final_cluster_cleanup_v4_merge_same_story_retained_duplicates",
-      "archiveCandidates": 10,
+      "archiveCandidates": 13,
       "currentBeforeRestore": 10,
-      "restoredArticles": 3,
+      "restoredArticles": 2,
       "blockedUnreachableTitles": 0,
       "mergedDuplicateVisibleArticles": 0,
       "retentionDays": 14,
       "restoredTitles": [
         "Trump’s Latest File Dump Resurfaces a Paranormal Number of UFO Sightings in 1952",
-        "Who Is Jon Kosloski? The NSA Scientist Who Runs the Pentagon’s UFO Office",
         "From an Anglesey 'disc' to a Llandudno 'orb' - the UFOs spotted over North Wales skies"
       ]
     },
@@ -933,26 +873,26 @@
       "relocatedAlienGovImmigrationSources": 0,
       "removedUnrelatedAlienGovClusterSources": 0,
       "restoredDepartmentFileReleaseSources": 0,
-      "articlesRefreshed": 13
+      "articlesRefreshed": 12
     },
     "sourceNewBadge": {
       "policy": "source_displayedAt_24h_window",
-      "updatedTopics": 13,
-      "newSources": 3
+      "updatedTopics": 12,
+      "newSources": 2
     },
     "newMarkerNormalization": {
       "policy": "new_only_for_notification_topics_or_sources_new_vs_previous_feed",
-      "correctedExistingTopics": 12,
-      "newTopics": 1,
-      "topicsWithNewSources": 0
+      "correctedExistingTopics": 10,
+      "newTopics": 2,
+      "topicsWithNewSources": 1
     },
     "finalNewEvents": {
       "policy": "new_marker_for_stable_topics_or_sources_not_seen_before_v2_ignore_rss_date_resurface",
-      "notifications": 3,
-      "freshSources": 3,
+      "notifications": 1,
+      "freshSources": 1,
       "correctedOldSourceMarkers": 0,
       "resurfacedSeenItemsSuppressed": 0,
-      "seededSeenFromPreviousFeed": 38
+      "seededSeenFromPreviousFeed": 44
     }
   },
   "translations": {
@@ -964,10 +904,10 @@
         "provider": "original"
       },
       "de": {
-        "title": "Das Verteidigungsministerium veröffentlicht die zweite Ausgabe der Akten zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
-        "summary": "Das Kriegsministerium gibt an, dass es die zweite Veröffentlichung von freigegebenen und historischen Akten zu nicht identifizierten anomalen Phänomenen im Rahmen des Presidential Unsealing and Reporting System for UAP Encounters, kurz PURSUE, veröffentlicht. In der Mitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO zu finden ist und dass weitere Akten nach und nach veröffentlicht werden. Sean Parnell, Assistent des Kriegsministers für Öffentlichkeitsarbeit und Hauptsprecher des Pentagons als Quelle der Aussage genannt wird.",
+        "title": "Das Kriegsministerium veröffentlicht die zweite Veröffentlichung von Dateien zu nicht identifizierten anomalen Phänomenen auf WAR.GOV/UFO",
+        "summary": "Das Kriegsministerium gibt bekannt, dass es die zweite Veröffentlichung freigegebener und historischer Dateien zu nicht identifizierten anomalen Phänomenen als Teil des Presidential Unsealing and Reporting System for UAP Encounters (PURSUE) veröffentlicht. In der Pressemitteilung heißt es, dass die Sammlung weiterhin auf WAR.GOV/UFO gespeichert ist und dass nach und nach weitere Dateien veröffentlicht werden. Als Quelle der Aussage wird der Assistent des Kriegsministers für öffentliche Angelegenheiten und Chefsprecher des Pentagons, Sean Parnell, genannt.",
         "sourceHash": "1eabc4bbacd83720981740a2605ebb783b94c015",
-        "provider": "mymemory"
+        "provider": "google"
       }
     }
   },
