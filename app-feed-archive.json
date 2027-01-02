@@ -1,59 +1,7 @@
 {
-  "timestamp": "2027-01-01T18:39:39Z",
+  "timestamp": "2027-01-02T09:42:40Z",
   "retentionDays": 14,
   "articles": [
-    {
-      "id": "sighting-trump-s-latest-file-dump-resurfaces-a-paranormal-number-of-ufo-sightings-in-1952",
-      "title": "Trump’s Latest File Dump Resurfaces a Paranormal Number of UFO Sightings in 1952",
-      "source": "U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmxUWmMxdUNBZHFmU01HVnNfb1NPdUJ2c3U1ZFBKSi1LNVVfUUgwS3JGY1JrZ3BfazUzd0NZQ3R5Y1dQRkZJVTJKaU9jajdSX1VnckQwRXlDQVdDdnlSWnQ4Y1dsZGtZMWI0R0IwYjgxTXhoZzNBOXBiQUQzcmpmWmhxQ3I2TU1BRUhrQl9JTW5EUnd6WnFTZWR1YmtSb1hkbUdLdXBaQkI5dw?oc=5",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T22:41:00Z",
-      "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
-      "quality": 59,
-      "qualityBreakdown": [
-        {
-          "label": "Basis",
-          "points": 27,
-          "text": "UAP/UFO-Bezug erkannt und Unterhaltung/Gaming herausgefiltert."
-        },
-        {
-          "label": "Begriffe",
-          "points": 6,
-          "text": "SIGHTINGS, TRUMP als relevante Themenbegriffe erkannt."
-        },
-        {
-          "label": "Titel",
-          "points": 4,
-          "text": "Relevante Begriffe stehen direkt im Titel."
-        },
-        {
-          "label": "Quelle",
-          "points": 9,
-          "text": "Quelle ist offiziell oder ein etabliertes Nachrichtenmedium."
-        },
-        {
-          "label": "Starker Titel",
-          "points": 13,
-          "text": "Der Titel enthält einen klaren UAP/UFO-Bezug."
-        }
-      ],
-      "qualityExplanation": "Die Punkte zeigen UAP-Bezug, starke Begriffe, offizielle Stellen, Quellenvertrauen, mehrere Quellen und bei schwachen Einzelquellen einen vorsichtigen Abzug.",
-      "matchedTerms": [
-        "SIGHTINGS",
-        "TRUMP"
-      ],
-      "summaryStatus": {
-        "articleContentSummary": "missing"
-      },
-      "sourceQuality": 59,
-      "displayedAt": "2026-12-22T17:47:17Z",
-      "sourceDisplayedAt": "2026-12-22T17:47:17Z",
-      "retainedFromPreviousScan": true
-    },
     {
       "id": "cryopreserved-specimens-ufo-whistleblower-describes-evidence-on-recovered-biological-metal-he-himself-investigated",
       "title": "\"Cryopreserved specimens\": UFO whistleblower describes evidence on recovered \"biological metal\" he himself investigated",
@@ -106,7 +54,9 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 56,
-      "displayedAt": "2026-12-26T09:11:43Z"
+      "displayedAt": "2026-12-26T09:11:43Z",
+      "sourceDisplayedAt": "2026-12-26T09:11:43Z",
+      "retainedFromPreviousScan": true
     },
     {
       "id": "ufo-expert-predicts-crazy-ride-in-2027-elizabeth-vargas-reports",
@@ -124,8 +74,7 @@
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0ZNNmJaYWVwZnZXTkV5TzVERUdOaEotSDZVVm5qRW5tbWtHdndQMWxoVUgxai1LR2thZTNxelpWVEMyS21yaE5NR01XVVlObGJ2c0ZSajBSWUZRbEtvUnFHVXc1bFE0eTU2d1JsVjd5RHV3d1JFZnhhYmhuRGliaElUM21uMEcwVEZUV2tn0gGTAUFVX3lxTE5IdWpfYXRTQTREMHlqa081bk9pSERTQWRkQmNhbVdTcVdqZU1tNDZfTGN5Z05vOXNrWlVLT2p5MjhVRkt1YmFmM3dQdHpvV2xtbm41S3FVZFZ4bWJMN3Jqdng1aU56Z1Q4OU9MbVptR3RDMkZmZU4zS3VzUnRqelV4RS1kYTB2NmpkMjNONXE1ZEFDaw?oc=5",
           "source": "NewsNation",
           "publishedAt": "2026-12-31T05:28:08Z",
-          "displayedAt": "2026-12-31T09:55:58Z",
-          "isNew": true
+          "displayedAt": "2026-12-31T05:28:08Z"
         }
       ],
       "clusterTitles": [
