@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T09:42:40Z",
+  "timestamp": "2027-01-02T17:13:29Z",
   "retentionDays": 14,
   "articles": [
     {
@@ -262,16 +262,26 @@
       "retainedFromPreviousScan": true
     },
     {
-      "id": "uap-and-ufo-classification-guide-skywatcher-identifies-nine-reported-patterns-in-unidentified-aerial-phenomena",
-      "title": "UAP and UFO Classification Guide: Skywatcher Identifies Nine Reported Patterns in Unidentified Aerial Phenomena",
-      "source": "USA Herald",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKSVF4bU1kcTFkQ0J6SFR0dzR3bWhERlZoZkp4M2lpSDdnMG4tMDg3Q3NNc002ZFVEMF9ERnFoU2Z0ekxwSUJJcnhHb29OWFNPLXBiOEVnUWU?oc=5",
+      "id": "sighting-flashing-lights-flying-discs-and-a-mother-ship-psni-received-seven-ufo-reports-this-year",
+      "title": "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year",
+      "source": "The Irish Times",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2g1Z2xVOElHZWQ1X0Z5RzFDd2VNSWZDNDl5NlFFdXd5WEs3eXNRTFRKcFZkdFg1Y3M0a0c2endTZldEcWRFQnJ3UkRweVl1NjZhZnAySnpTVFo5T2p2dVdlV25RQWFlWUpNZHVXMkNYeTljVFFTd3JOM1d0OFd6QkMySHo4VG9WOTJTc2pmUlpoMElwRno3RkVwV1Rzb18yN3FUSFZjNXVJekFWQmYzeFdMaXB0bjBTZWhYXzNEblFKTXFnUlRuTnlpQjR5a0o4?oc=5",
       "date": "2026-12-31",
-      "publishedAt": "2026-12-31T17:29:19Z",
+      "publishedAt": "2026-12-31T11:36:54Z",
       "summary": "",
-      "mentions": 1,
-      "otherSources": [],
-      "clusterTitles": [],
+      "mentions": 2,
+      "otherSources": [
+        {
+          "title": "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year",
+          "source": "BreakingNews.ie",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGJkRHdxRTJfUmRKNzdGeG5tWnJBNnR1cV9nZGhvOHdLR3A2RnJ2SzZkSHotN0U1RDFCdk0wYkh5YWZLTm1EbHViY0ZnYXhBSGpTTXRpV05saEREUWJFQ1dtUDdCMWdaM0RwMHRjUExUeXdnaXpMcXhVWEM5d2ZDa1dmUGhSRzZibkpCc2NuclZ4QlBGRDlva3lHbW4xT1JXZng4cmRlbVpkenNJNTczaC0zbU5nYUt5QUZrN1ZQT3RzaUNsN29lNHFRNk4xVmlXZTU5eGZkbw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGJkRHdxRTJfUmRKNzdGeG5tWnJBNnR1cV9nZGhvOHdLR3A2RnJ2SzZkSHotN0U1RDFCdk0wYkh5YWZLTm1EbHViY0ZnYXhBSGpTTXRpV05saEREUWJFQ1dtUDdCMWdaM0RwMHRjUExUeXdnaXpMcXhVWEM5d2ZDa1dmUGhSRzZibkpCc2NuclZ4QlBGRDlva3lHbW4xT1JXZng4cmRlbVpkenNJNTczaC0zbU5nYUt5QUZrN1ZQT3RzaUNsN29lNHFRNk4xVmlXZTU5eGZkbw?oc=5",
+          "publishedAt": "2026-12-31T11:36:27Z"
+        }
+      ],
+      "clusterTitles": [
+        "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year"
+      ],
       "quality": 40,
       "qualityBreakdown": [
         {
@@ -291,15 +301,15 @@
         "articleContentSummary": "missing"
       },
       "sourceQuality": 40,
-      "displayedAt": "2026-12-31T18:19:41Z"
+      "displayedAt": "2027-01-02T17:13:29Z"
     },
     {
-      "id": "sighting-flashing-lights-flying-discs-and-a-mother-ship-psni-received-seven-ufo-reports-this-year",
-      "title": "Flashing lights, flying discs and a mother ship: PSNI received seven UFO reports this year",
-      "source": "BreakingNews.ie",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGJkRHdxRTJfUmRKNzdGeG5tWnJBNnR1cV9nZGhvOHdLR3A2RnJ2SzZkSHotN0U1RDFCdk0wYkh5YWZLTm1EbHViY0ZnYXhBSGpTTXRpV05saEREUWJFQ1dtUDdCMWdaM0RwMHRjUExUeXdnaXpMcXhVWEM5d2ZDa1dmUGhSRzZibkpCc2NuclZ4QlBGRDlva3lHbW4xT1JXZng4cmRlbVpkenNJNTczaC0zbU5nYUt5QUZrN1ZQT3RzaUNsN29lNHFRNk4xVmlXZTU5eGZkbw?oc=5",
+      "id": "uap-and-ufo-classification-guide-skywatcher-identifies-nine-reported-patterns-in-unidentified-aerial-phenomena",
+      "title": "UAP and UFO Classification Guide: Skywatcher Identifies Nine Reported Patterns in Unidentified Aerial Phenomena",
+      "source": "USA Herald",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKSVF4bU1kcTFkQ0J6SFR0dzR3bWhERlZoZkp4M2lpSDdnMG4tMDg3Q3NNc002ZFVEMF9ERnFoU2Z0ekxwSUJJcnhHb29OWFNPLXBiOEVnUWU?oc=5",
       "date": "2026-12-31",
-      "publishedAt": "2026-12-31T11:36:27Z",
+      "publishedAt": "2026-12-31T17:29:19Z",
       "summary": "",
       "mentions": 1,
       "otherSources": [],
